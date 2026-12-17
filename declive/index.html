@@ -1,0 +1,658 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Guia Interativo: Terreno em Declive em Atibaia | LUIS CLAUDIO RODRIGUES</title>
+<meta name="description" content="Antes de comprar terreno em declive, faça esta conta: engenharia (NBR 11682), calculadora do investidor, projeto em cortes e checklist completo." />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+<style>
+  :root {
+    --bg: #0A0E14;
+    --bg-alt: #0F151E;
+    --card: #111823;
+    --border: #1F2937;
+    --accent: #FFC400;
+    --accent-dim: rgba(255, 196, 0, 0.14);
+    --emerald: #10B981;
+    --danger: #E11D48;
+    --text: #EDEFF3;
+    --muted: #B4BDCA;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html { scroll-behavior: smooth; background: var(--bg); color: var(--text); font-family: 'Inter', system-ui, -apple-system, sans-serif; }
+  body { background: var(--bg); color: var(--text); line-height: 1.62; -webkit-font-smoothing: antialiased; }
+
+  h1, h2, h3, .anton {
+    font-family: 'Anton', Impact, 'Arial Black', sans-serif;
+    letter-spacing: 0.03em;
+    text-transform: uppercase;
+    font-weight: 400;
+    line-height: 1.08;
+  }
+
+  .container { max-width: 1080px; margin: 0 auto; padding: 0 24px; }
+
+  /* HEADER FIXO */
+  header.topbar {
+    position: sticky; top: 0; z-index: 100;
+    background: rgba(10, 14, 20, 0.92);
+    backdrop-filter: blur(12px);
+    border-bottom: 1px solid var(--border);
+  }
+  .topbar-inner {
+    display: flex; align-items: center; justify-content: space-between; gap: 16px;
+    padding: 14px 24px; max-width: 1080px; margin: 0 auto; flex-wrap: wrap;
+  }
+  .brand-name { font-family: 'Anton', sans-serif; font-size: 1.15rem; color: var(--text); letter-spacing: 0.05em; }
+  .brand-sub { font-size: 0.72rem; color: var(--accent); font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; }
+  nav.anchors { display: flex; gap: 20px; align-items: center; }
+  nav.anchors a { color: var(--muted); text-decoration: none; font-size: 0.85rem; font-weight: 600; transition: color 0.2s; }
+  nav.anchors a:hover { color: var(--accent); }
+  .btn-ig-top {
+    display: inline-flex; align-items: center; gap: 8px;
+    background: var(--accent); color: #0A0E14; font-weight: 800; font-size: 0.82rem;
+    padding: 9px 16px; border-radius: 999px; text-decoration: none; text-transform: uppercase;
+    letter-spacing: 0.04em; transition: transform 0.18s, box-shadow 0.18s;
+  }
+  .btn-ig-top:hover { transform: translateY(-1px); box-shadow: 0 6px 20px rgba(255, 196, 0, 0.30); }
+
+  /* HERO */
+  .hero {
+    padding: 64px 0 56px;
+    background: radial-gradient(circle at 80% 10%, rgba(255, 196, 0, 0.10), transparent 55%), var(--bg);
+    border-bottom: 1px solid var(--border);
+  }
+  .hero-grid { display: grid; grid-template-columns: 1.15fr 0.85fr; gap: 38px; align-items: center; }
+  .badge {
+    display: inline-block; background: var(--accent-dim); color: var(--accent);
+    border: 1px solid rgba(255, 196, 0, 0.45); border-radius: 999px;
+    padding: 6px 14px; font-size: 0.74rem; font-weight: 800; letter-spacing: 0.10em;
+    text-transform: uppercase; margin-bottom: 18px;
+  }
+  .hero h1 { font-size: clamp(2.3rem, 5vw, 3.65rem); color: #FFFFFF; margin-bottom: 18px; }
+  .hero h1 span { color: var(--accent); }
+  .hero-lead { color: var(--muted); font-size: 1.05rem; margin-bottom: 26px; max-width: 560px; }
+  .hero-actions { display: flex; flex-wrap: wrap; gap: 12px; }
+  .btn-primary {
+    display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+    background: var(--accent); color: #0A0E14; font-weight: 800; font-size: 0.92rem;
+    padding: 13px 22px; border-radius: 10px; text-decoration: none; transition: all 0.2s;
+  }
+  .btn-primary:hover { background: #ffd133; transform: translateY(-1px); }
+  .btn-ghost {
+    display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+    background: var(--card); color: var(--text); border: 1px solid var(--border);
+    font-weight: 700; font-size: 0.90rem; padding: 13px 20px; border-radius: 10px;
+    text-decoration: none; transition: all 0.2s; cursor: pointer;
+  }
+  .btn-ghost:hover { border-color: var(--accent); color: var(--accent); }
+  .hero-cover-wrap {
+    position: relative; border-radius: 16px; overflow: hidden;
+    border: 1px solid rgba(255, 196, 0, 0.35); box-shadow: 0 24px 60px rgba(0, 0, 0, 0.55);
+    background: var(--card);
+  }
+  .hero-cover-wrap img { display: block; width: 100%; height: auto; }
+  .hero-cover-caption {
+    padding: 12px 16px; background: rgba(10, 14, 20, 0.94); border-top: 1px solid var(--border);
+    font-size: 0.78rem; color: var(--muted); display: flex; justify-content: space-between;
+  }
+  .hero-cover-caption strong { color: var(--accent); }
+
+  /* SEÇÕES ALTERNADAS */
+  section.block { padding: 68px 0; border-bottom: 1px solid var(--border); }
+  section.block.alt { background: var(--bg-alt); }
+  .sec-kicker {
+    color: var(--accent); font-size: 0.80rem; font-weight: 800; letter-spacing: 0.14em;
+    text-transform: uppercase; margin-bottom: 8px; display: block;
+  }
+  .sec-title { font-size: clamp(1.9rem, 3.6vw, 2.65rem); color: #FFFFFF; margin-bottom: 12px; }
+  .sec-sub { color: var(--muted); font-size: 0.98rem; max-width: 680px; margin-bottom: 34px; }
+
+  /* 01 · O BÁSICO (6 CARDS NUMERADOS) */
+  .cards-6 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
+  .card {
+    background: var(--card); border: 1px solid var(--border); border-radius: 14px;
+    padding: 24px; transition: border-color 0.22s, transform 0.22s;
+    break-inside: avoid;
+  }
+  .card:hover { border-color: var(--accent); transform: translateY(-2px); }
+  .card-num {
+    font-family: 'Anton', sans-serif; font-size: 1.9rem; color: var(--accent);
+    line-height: 1; margin-bottom: 12px; display: inline-block;
+  }
+  .card h3 { font-size: 1.25rem; color: #FFFFFF; margin-bottom: 10px; }
+  .card p { font-size: 0.90rem; color: var(--muted); }
+
+  /* 02 · CALCULADORA INTERATIVA */
+  .calc-shell {
+    background: var(--card); border: 1px solid var(--border); border-radius: 18px;
+    padding: 28px; display: grid; grid-template-columns: 0.95fr 1.05fr; gap: 30px;
+    break-inside: avoid;
+  }
+  .input-group { margin-bottom: 20px; }
+  .input-header { display: flex; justify-content: space-between; align-items: baseline; margin-bottom: 8px; }
+  .input-header label { font-size: 0.88rem; font-weight: 700; color: var(--text); }
+  .input-val { font-family: 'Anton', sans-serif; font-size: 1.25rem; color: var(--accent); }
+  .input-row { display: flex; gap: 12px; align-items: center; }
+  input[type="range"] { flex: 1; accent-color: var(--accent); cursor: pointer; height: 6px; }
+  input[type="number"] {
+    width: 92px; background: var(--bg); color: var(--text); border: 1px solid var(--border);
+    border-radius: 8px; padding: 8px 10px; font-weight: 700; font-size: 0.92rem; text-align: right;
+  }
+  input[type="number"]:focus { outline: none; border-color: var(--accent); }
+
+  .calc-results { display: flex; flex-direction: column; gap: 16px; }
+  .res-box {
+    background: var(--bg); border: 1px solid var(--border); border-radius: 12px; padding: 18px 20px;
+  }
+  .res-box.danger { border-left: 4px solid var(--danger); }
+  .res-box.winner { border: 1px solid rgba(255, 196, 0, 0.55); border-left: 4px solid var(--emerald); }
+  .res-tag { font-size: 0.72rem; font-weight: 800; letter-spacing: 0.1em; text-transform: uppercase; margin-bottom: 6px; display: block; }
+  .res-box.danger .res-tag { color: #FDA4AF; }
+  .res-box.winner .res-tag { color: #34D399; }
+  .res-big { font-family: 'Anton', sans-serif; font-size: 1.75rem; color: #FFFFFF; margin-bottom: 6px; }
+  .res-box.winner .res-big { color: var(--accent); }
+  .res-detail { font-size: 0.85rem; color: var(--muted); }
+
+  .bar-wrap { margin-top: 8px; }
+  .bar-label { display: flex; justify-content: space-between; font-size: 0.78rem; font-weight: 700; color: var(--muted); margin-bottom: 5px; }
+  .bar-track { height: 12px; background: #1A2332; border-radius: 999px; overflow: hidden; margin-bottom: 10px; }
+  .bar-fill-red { height: 100%; background: linear-gradient(90deg, #E11D48, #FB7185); border-radius: 999px; transition: width 0.35s ease; }
+  .bar-fill-gold { height: 100%; background: linear-gradient(90deg, #FFC400, #10B981); border-radius: 999px; transition: width 0.35s ease; }
+  .calc-disclaimer {
+    margin-top: 18px; font-size: 0.78rem; color: #8B96A8; background: rgba(15, 21, 30, 0.7);
+    border: 1px solid var(--border); border-radius: 10px; padding: 12px 14px;
+  }
+
+  /* 03 · TABELA COMPARATIVA */
+  .table-wrap { overflow-x: auto; border-radius: 14px; border: 1px solid var(--border); background: var(--card); break-inside: avoid; }
+  table.comp-table { width: 100%; border-collapse: collapse; min-width: 680px; }
+  table.comp-table th, table.comp-table td { padding: 16px 18px; text-align: left; border-bottom: 1px solid var(--border); font-size: 0.90rem; }
+  table.comp-table thead th {
+    background: #0D131C; font-family: 'Anton', sans-serif; font-size: 1.05rem; letter-spacing: 0.05em; color: #FFFFFF;
+  }
+  table.comp-table thead th.col-win { color: #0A0E14; background: var(--accent); }
+  table.comp-table tbody td:first-child { font-weight: 700; color: #FFFFFF; }
+  table.comp-table tbody td { color: var(--muted); }
+  table.comp-table tbody td.col-win { background: rgba(255, 196, 0, 0.07); color: #EDEFF3; font-weight: 600; }
+  table.comp-table tbody tr:last-child td { border-bottom: none; }
+
+  /* 04 · CHECKLIST INTERATIVO */
+  .progress-card {
+    background: var(--card); border: 1px solid var(--border); border-radius: 14px;
+    padding: 18px 22px; margin-bottom: 20px; display: flex; flex-direction: column; gap: 10px;
+  }
+  .progress-top { display: flex; justify-content: space-between; align-items: center; }
+  .progress-count { font-family: 'Anton', sans-serif; font-size: 1.35rem; color: var(--accent); }
+  .progress-bar-bg { height: 10px; background: #1B2433; border-radius: 999px; overflow: hidden; }
+  .progress-bar-fill { height: 100%; width: 0%; background: linear-gradient(90deg, var(--accent), var(--emerald)); transition: width 0.25s ease; }
+
+  .checklist-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 14px; }
+  .check-item {
+    display: flex; align-items: flex-start; gap: 14px; cursor: pointer;
+    background: var(--card); border: 1px solid var(--border); border-radius: 12px;
+    padding: 18px; transition: border-color 0.2s, background 0.2s; break-inside: avoid;
+  }
+  .check-item:hover { border-color: var(--accent); }
+  .check-item.checked { border-color: var(--emerald); background: rgba(16, 185, 129, 0.08); }
+  .check-item input[type="checkbox"] {
+    width: 22px; height: 22px; margin-top: 2px; accent-color: var(--emerald); cursor: pointer; flex-shrink: 0;
+  }
+  .check-title { font-weight: 800; color: #FFFFFF; font-size: 0.96rem; margin-bottom: 4px; display: block; }
+  .check-desc { font-size: 0.84rem; color: var(--muted); display: block; }
+
+  /* CTA FINAL */
+  .cta-box {
+    background: linear-gradient(135deg, #131B29 0%, #0E1520 100%);
+    border: 2px solid var(--accent); border-radius: 20px; padding: 44px 36px;
+    text-align: center; box-shadow: 0 24px 60px rgba(0, 0, 0, 0.45); break-inside: avoid;
+  }
+  .cta-box h2 { font-size: clamp(2rem, 4vw, 2.9rem); color: #FFFFFF; margin-bottom: 14px; }
+  .cta-box h2 span { color: var(--accent); }
+  .cta-box p { color: var(--muted); max-width: 640px; margin: 0 auto 28px; font-size: 1rem; }
+  .cta-buttons { display: flex; justify-content: center; flex-wrap: wrap; gap: 14px; }
+
+  /* RODAPÉ */
+  footer.site-footer {
+    padding: 40px 0 48px; background: #070A0F; text-align: center;
+    border-top: 1px solid var(--border);
+  }
+  .footer-id { font-family: 'Anton', sans-serif; font-size: 1.15rem; color: var(--text); letter-spacing: 0.06em; margin-bottom: 6px; }
+  .footer-creci { color: var(--accent); font-size: 0.82rem; font-weight: 700; letter-spacing: 0.08em; margin-bottom: 16px; }
+  .footer-legal { color: #7C8798; font-size: 0.78rem; max-width: 780px; margin: 0 auto; line-height: 1.55; }
+  .hub-back { display: inline-block; margin-top: 16px; color: var(--accent); font-size: 0.84rem; font-weight: 700; text-decoration: none; }
+
+  @media (max-width: 860px) {
+    .hero-grid, .calc-shell { grid-template-columns: 1fr; }
+    .cards-6 { grid-template-columns: 1fr; }
+    .checklist-grid { grid-template-columns: 1fr; }
+    nav.anchors { display: none; }
+  }
+
+  @media print {
+    @page { size: A4 portrait; margin: 0; }
+    html, body { background: #0A0E14 !important; -webkit-print-color-adjust: exact !important; print-color-adjust: exact !important; }
+    header.topbar { position: static; }
+    nav.anchors, .no-print { display: none !important; }
+    .hero { padding: 28px 0 32px; break-after: page; page-break-after: always; }
+    section.block { padding: 28px 0 24px; break-before: page; page-break-before: always; }
+    section.block.print-merge { break-before: auto; page-break-before: auto; padding-top: 18px; }
+    .cards-6 { grid-template-columns: repeat(2, 1fr); gap: 14px; }
+    .card { padding: 18px; }
+    .calc-shell { grid-template-columns: 0.95fr 1.05fr; padding: 20px; gap: 20px; }
+    .checklist-grid { grid-template-columns: repeat(2, 1fr); gap: 12px; }
+    .check-item { padding: 14px; }
+    .cta-box { padding: 26px 24px; }
+    footer.site-footer { padding: 22px 0 24px; }
+    .card, .calc-shell, .table-wrap, .cta-box, .check-item, footer.site-footer { break-inside: avoid; page-break-inside: avoid; }
+  }
+</style>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="topbar-inner">
+    <div>
+      <div class="brand-name">LUIS CLAUDIO RODRIGUES</div>
+      <div class="brand-sub">GESTOR IMOBILIÁRIO · CRECI 338428-F · ATIBAIA</div>
+    </div>
+    <nav class="anchors">
+      <a href="#basico">01 · O Básico</a>
+      <a href="#calculadora">02 · Calculadora</a>
+      <a href="#comparativo">03 · Comparativo</a>
+      <a href="#checklist">04 · Checklist</a>
+    </nav>
+    <a class="btn-ig-top" href="https://www.instagram.com/luis.claudio.atibaia/" target="_blank" rel="noopener">Seguir no Instagram</a>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="container hero-grid">
+    <div>
+      <span class="badge">GUIA INTERATIVO · ENGENHARIA &amp; INVESTIMENTO · ATIBAIA</span>
+      <h1>ANTES DE COMPRAR <span>TERRENO EM DECLIVE</span>, FAÇA ESTA CONTA</h1>
+      <p class="hero-lead">
+        Um lote em declive pode custar até 30% menos na escritura — mas sem projeto em cortes e engenharia de contenção (ABNT NBR 11682), o barato vira muro enterrado. Use este guia técnico para comprar com margem real.
+      </p>
+      <div class="hero-actions no-print">
+        <a class="btn-primary" href="#calculadora">Abrir Calculadora do Investidor ↓</a>
+        <a class="btn-ghost" href="https://wa.me/5511981749220?text=Ol%C3%A1%20Luis%20Claudio%21%20Acabei%20de%20ver%20o%20Guia%20Interativo%20sobre%20Terreno%20em%20Declive%20e%20gostaria%20de%20analisar%20um%20terreno%20em%20Atibaia%20antes%20de%20fechar%20neg%C3%B3cio." target="_blank" rel="noopener">Falar no WhatsApp</a>
+        <a class="btn-ghost" href="https://api.whatsapp.com/send?text=Antes%20de%20comprar%20terreno%20em%20declive%2C%20vale%20fazer%20essa%20conta%21%20Veja%20o%20Guia%20Interativo%20com%20Calculadora%20e%20Checklist%20do%20Luis%20Claudio%20Rodrigues%20%28CRECI%20338428-F%29%3A%20https%3A%2F%2Fluislcsr-oss.github.io%2Fterrenodeclive%2Fdeclive%2F" target="_blank" rel="noopener">Compartilhar no WhatsApp</a>
+      </div>
+    </div>
+    <div class="hero-cover-wrap">
+      <img src="img/capa.jpg" alt="Corte isométrico de casa moderna em terreno em declive com vista para as montanhas" />
+      <div class="hero-cover-caption">
+        <span>Corte Isométrico · <strong>Projeto em Patamares</strong></span>
+        <span>ABNT NBR 11682 · SINAPI/CUB-SP</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="block alt" id="basico">
+  <div class="container">
+    <span class="sec-kicker">01 · O BÁSICO QUE DEFINE O SEU ORÇAMENTO</span>
+    <h2 class="sec-title">6 PILARES DA ENGENHARIA EM DECLIVE</h2>
+    <p class="sec-sub">Entenda em 2 minutos o que acontece por baixo da grama antes de assinar o contrato ou contratar a terraplanagem.</p>
+
+    <div class="cards-6">
+      <article class="card">
+        <span class="card-num">01</span>
+        <h3>Empuxo do Solo</h3>
+        <p>Cada metro de caimento representa toneladas de terra empurrando lateralmente qualquer contenção. Muro comum de tijolo sem cálculo faz barriga, trinca na base e colapsa.</p>
+      </article>
+      <article class="card">
+        <span class="card-num">02</span>
+        <h3>Estacas até Solo Firme</h3>
+        <p>Pela ABNT NBR 6122 e sondagem SPT (NBR 6484), a fundação precisa atravessar o aterro ou solo solto até ancorar em camada resistente, evitando recalques e rachaduras na casa.</p>
+      </article>
+      <article class="card">
+        <span class="card-num">03</span>
+        <h3>Muro de Arrimo NBR 11682</h3>
+        <p>A contenção estrutural exige sapata dimensionada e armadura de aço posicionada na face de tração (lado da terra), resistindo ao tombamento e ao deslizamento conforme a NBR 11682.</p>
+      </article>
+      <article class="card">
+        <span class="card-num">04</span>
+        <h3>Pressão Hidrostática</h3>
+        <p>Na chuva forte, a água infiltra atrás do muro, satura o solo e praticamente dobra a carga lateral. Sem saída de água, até concreto armado se transforma numa represa sob risco.</p>
+      </article>
+      <article class="card">
+        <span class="card-num">05</span>
+        <h3>Dreno Francês e Barbacãs</h3>
+        <p>Camada de brita + manta geotêxtil (que impede a terra de entupir as pedras) + tubo perfurado e barbacãs garantem que a água escoe limpa, aliviando a pressão atrás do muro.</p>
+      </article>
+      <article class="card">
+        <span class="card-num">06</span>
+        <h3>Projeto em Cortes / Patamares</h3>
+        <p>O verdadeiro pulo do gato: em vez de gastar fortunas aterrando tudo, você acompanha o caimento em níveis e transforma a contenção em estrutura de um pavimento inferior útil + vista eterna.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="block" id="calculadora">
+  <div class="container">
+    <span class="sec-kicker">02 · A CONTA DO INVESTIDOR</span>
+    <h2 class="sec-title">SIMULE ATERRO BRUTO VS. PROJETO EM CORTES</h2>
+    <p class="sec-sub">Ajuste os parâmetros do lote abaixo para comparar o impacto da obra oculta no aterro bruto frente ao ganho de área útil no projeto escalonado em cortes.</p>
+
+    <div class="calc-shell">
+      <div>
+        <div class="input-group">
+          <div class="input-header">
+            <label for="areaInput">Área do Terreno (m²)</label>
+            <span class="input-val" id="areaOut">360 m²</span>
+          </div>
+          <div class="input-row">
+            <input type="range" id="areaRange" min="150" max="1200" step="10" value="360" />
+            <input type="number" id="areaInput" min="150" max="2000" step="10" value="360" />
+          </div>
+        </div>
+
+        <div class="input-group">
+          <div class="input-header">
+            <label for="desnivelInput">Desnível Aproximado (m)</label>
+            <span class="input-val" id="desnivelOut">3,5 m</span>
+          </div>
+          <div class="input-row">
+            <input type="range" id="desnivelRange" min="1.5" max="8.0" step="0.5" value="3.5" />
+            <input type="number" id="desnivelInput" min="1.0" max="12.0" step="0.5" value="3.5" />
+          </div>
+        </div>
+
+        <div class="input-group">
+          <div class="input-header">
+            <label for="descontoInput">Desconto no Lote vs. Plano (%)</label>
+            <span class="input-val" id="descontoOut">25%</span>
+          </div>
+          <div class="input-row">
+            <input type="range" id="descontoRange" min="5" max="45" step="1" value="25" />
+            <input type="number" id="descontoInput" min="0" max="60" step="1" value="25" />
+          </div>
+        </div>
+
+        <div class="bar-wrap">
+          <div class="bar-label"><span>Aterro Bruto · Custo por m² Útil</span><span id="barAterroTxt">R$ 5.200/m²</span></div>
+          <div class="bar-track"><div class="bar-fill-red" id="barAterro" style="width: 88%;"></div></div>
+
+          <div class="bar-label"><span>Projeto em Cortes · Custo Diluído por m² Útil</span><span id="barCortesTxt">R$ 4.350/m²</span></div>
+          <div class="bar-track"><div class="bar-fill-gold" id="barCortes" style="width: 72%;"></div></div>
+        </div>
+      </div>
+
+      <div class="calc-results">
+        <div class="res-box danger">
+          <span class="res-tag">A) ATERRO BRUTO (DINHEIRO ENTERRADO)</span>
+          <div class="res-big" id="resAterroCusto">R$ 86.000 a R$ 128.000</div>
+          <p class="res-detail" id="resAterroDetalhe">
+            Custo extra estimado de arrimo alto + aterro compactado + estacas profundas para nivelar o lote, sem ganhar um único m² construído a mais.
+          </p>
+        </div>
+
+        <div class="res-box winner">
+          <span class="res-tag">B) PROJETO EM CORTES / PATAMARES (VISÃO DE INVESTIDOR)</span>
+          <div class="res-big" id="resCortesGanho">+72 m² de Área Útil Extra</div>
+          <p class="res-detail" id="resCortesDetalhe">
+            Aproveitando o caimento natural para criar pavimento inferior (garagem/gourmet/escritório), o custo médio por m² construído cai cerca de 16% e o imóvel entrega vista permanente.
+          </p>
+        </div>
+
+        <div class="res-box">
+          <span class="res-tag" style="color: var(--accent);">LEITURA ESTRATÉGICA DO DESCONTO</span>
+          <p class="res-detail" id="resResumo">
+            Com 25% de desconto na compra do terreno, a economia inicial ajuda a financiar boa parte da engenharia — desde que você projete em cortes em vez de aterrar.
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <div class="calc-disclaimer">
+      <strong>Aviso Educativo:</strong> Os valores acima são estimativas referenciais baseadas em faixas médias do SINAPI (Caixa/IBGE) e CUB-SP (SindusCon-SP) para o Estado de São Paulo. O orçamento exato depende sempre de sondagem SPT (ABNT NBR 6484), levantamento planialtimétrico, tipo de solo, lençol freático e projeto estrutural assinado por engenheiro habilitado (CREA/CAU).
+    </div>
+  </div>
+</section>
+
+<section class="block alt" id="comparativo">
+  <div class="container">
+    <span class="sec-kicker">03 · COMPARATIVO TÉCNICO</span>
+    <h2 class="sec-title">PLANO VS. DECLIVE COM ATERRO VS. DECLIVE EM CORTES</h2>
+    <p class="sec-sub">Compare os 7 critérios decisivos que separam quem perde margem de quem valoriza patrimônio em condomínios de Atibaia e região.</p>
+
+    <div class="table-wrap">
+      <table class="comp-table">
+        <thead>
+          <tr>
+            <th>Critério</th>
+            <th>Terreno Plano</th>
+            <th>Declive com Aterro Bruto</th>
+            <th class="col-win">Declive em Cortes (Patamares)</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>1. Preço do Lote</td>
+            <td>Mais alto (alta disputa)</td>
+            <td>15% a 30% menor na escritura</td>
+            <td class="col-win">15% a 30% menor + melhor aproveitamento</td>
+          </tr>
+          <tr>
+            <td>2. Fundação</td>
+            <td>Mais simples e previsível</td>
+            <td>Cara (estacas profundas + aterro morto)</td>
+            <td class="col-win">Integrada aos patamares (eficiência estrutural)</td>
+          </tr>
+          <tr>
+            <td>3. Drenagem</td>
+            <td>Convencional (caimento para rua)</td>
+            <td>Crítica (alto empuxo hidrostático)</td>
+            <td class="col-win">Controlada por gravidade (dreno francês + barbacãs)</td>
+          </tr>
+          <tr>
+            <td>4. m² Construído</td>
+            <td>Limitado à projeção plana</td>
+            <td>Mesmo limite, com custo extra enterrado</td>
+            <td class="col-win">Pavimento inferior extra no mesmo terreno</td>
+          </tr>
+          <tr>
+            <td>5. Vista Permanente</td>
+            <td>Pode ser tampada por vizinhos</td>
+            <td>Parcial (limitada ao nível da rua)</td>
+            <td class="col-win">Vista panorâmica definitiva para o vale/serra</td>
+          </tr>
+          <tr>
+            <td>6. Liquidez de Revenda</td>
+            <td>Alta liquidez padrão</td>
+            <td>Baixa se houver histórico de trincas/aterro</td>
+            <td class="col-win">Alta no médio/alto padrão (efeito "Uau" na visita)</td>
+          </tr>
+          <tr>
+            <td>7. Perfil Ideal</td>
+            <td>Obra rápida / casa térrea simples</td>
+            <td>Evitar na maioria dos cenários</td>
+            <td class="col-win">Quem busca arquitetura marcante, m² extra e margem</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<section class="block" id="checklist">
+  <div class="container">
+    <span class="sec-kicker">04 · CHECKLIST INTERATIVO ANTES DE COMPRAR</span>
+    <h2 class="sec-title">6 ITENS OBRIGATÓRIOS ANTES DE ASSINAR O CONTRATO</h2>
+    <p class="sec-sub">Clique para marcar o que você já verificou no terreno. Leve esta lista na sua próxima visita técnica.</p>
+
+    <div class="progress-card">
+      <div class="progress-top">
+        <span style="font-weight: 700; color: var(--text);">Progresso da sua Auditoria de Compra</span>
+        <span class="progress-count" id="chkCount">Conferiu 0 de 6</span>
+      </div>
+      <div class="progress-bar-bg"><div class="progress-bar-fill" id="chkFill"></div></div>
+    </div>
+
+    <div class="checklist-grid">
+      <label class="check-item">
+        <input type="checkbox" class="chk-box" data-key="chk_spt" />
+        <span>
+          <span class="check-title">1. Sondagem SPT (ABNT NBR 6484)</span>
+          <span class="check-desc">Confirma a profundidade real do solo firme e se existe lençol freático raso antes de orçar fundação.</span>
+        </span>
+      </label>
+      <label class="check-item">
+        <input type="checkbox" class="chk-box" data-key="chk_esgoto" />
+        <span>
+          <span class="check-title">2. Cota de Esgoto e Água Pluvial</span>
+          <span class="check-desc">Verifique se há viela sanitária nos fundos ou se o pavimento inferior exigirá bomba de recalque.</span>
+        </span>
+      </label>
+      <label class="check-item">
+        <input type="checkbox" class="chk-box" data-key="chk_topo" />
+        <span>
+          <span class="check-title">3. Estudo Topográfico Planialtimétrico</span>
+          <span class="check-desc">Mede com exatidão as curvas de nível e o desnível real (evitando "olhômetro" enganoso na visita).</span>
+        </span>
+      </label>
+      <label class="check-item">
+        <input type="checkbox" class="chk-box" data-key="chk_dreno" />
+        <span>
+          <span class="check-title">4. Viabilidade de Drenagem (NBR 11682)</span>
+          <span class="check-desc">Preveja desde o anteprojeto onde a água do dreno francês e dos barbacãs será escoada com segurança.</span>
+        </span>
+      </label>
+      <label class="check-item">
+        <input type="checkbox" class="chk-box" data-key="chk_zoneamento" />
+        <span>
+          <span class="check-title">5. Consulta de Zoneamento (LC 952/2025)</span>
+          <span class="check-desc">Cheque recuos, taxa de ocupação, gabarito de altura e regras do condomínio/prefeitura em Atibaia.</span>
+        </span>
+      </label>
+      <label class="check-item">
+        <input type="checkbox" class="chk-box" data-key="chk_cortes" />
+        <span>
+          <span class="check-title">6. Anteprojeto em Cortes (Arquiteto + Engenheiro)</span>
+          <span class="check-desc">Valide a viabilidade de encaixar garagem, escritório ou área gourmet no pavimento inferior antes da escritura.</span>
+        </span>
+      </label>
+    </div>
+  </div>
+</section>
+
+<section class="block alt print-merge">
+  <div class="container">
+    <div class="cta-box">
+      <span class="badge">ANÁLISE TÉCNICA &amp; ESTRATÉGICA EM ATIBAIA</span>
+      <h2>NÃO COMPRE NO IMPULSO: <span>AVALIE O TERRENO COM QUEM ENTENDE</span></h2>
+      <p>
+        Está olhando um lote em declive em condomínio ou bairro nobre de Atibaia? Chame no WhatsApp para analisarmos topografia, potencial construtivo, zoneamento e margem real antes de você assinar o contrato.
+      </p>
+      <div class="cta-buttons">
+        <a class="btn-primary" href="https://wa.me/5511981749220?text=Ol%C3%A1%20Luis%20Claudio%21%20Acabei%20de%20ver%20o%20Guia%20Interativo%20sobre%20Terreno%20em%20Declive%20e%20gostaria%20de%20analisar%20um%20terreno%20em%20Atibaia%20antes%20de%20fechar%20neg%C3%B3cio." target="_blank" rel="noopener">Chamar no WhatsApp · (11) 98174-9220</a>
+        <a class="btn-ghost" href="https://www.instagram.com/luis.claudio.atibaia/" target="_blank" rel="noopener">Instagram @luis.claudio.atibaia</a>
+        <a class="btn-ghost no-print" href="https://api.whatsapp.com/send?text=Antes%20de%20comprar%20terreno%20em%20declive%2C%20vale%20fazer%20essa%20conta%21%20Veja%20o%20Guia%20Interativo%20com%20Calculadora%20e%20Checklist%20do%20Luis%20Claudio%20Rodrigues%20%28CRECI%20338428-F%29%3A%20https%3A%2F%2Fluislcsr-oss.github.io%2Fterrenodeclive%2Fdeclive%2F" target="_blank" rel="noopener">Compartilhar Guia</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-id">LUIS CLAUDIO RODRIGUES</div>
+    <div class="footer-creci">GESTOR IMOBILIÁRIO · CRECI 338428-F · ATIBAIA/SP</div>
+    <p class="footer-legal">
+      Aviso Educativo: Este guia interativo tem caráter estritamente informativo e educacional para apoio à decisão imobiliária. Valores de construção e contenção variam conforme características geotécnicas do solo, projeto arquitetônico e índices de mercado (SINAPI/CUB-SP). Sempre contrate engenheiro civil (CREA) e arquiteto (CAU) para projetos estruturais, sondagem SPT e execução de obra conforme as normas ABNT NBR 11682, NBR 6122 e NBR 6484.
+    </p>
+    <a class="hub-back no-print" href="../index.html">← Ver todos os Guias Interativos de LUIS CLAUDIO RODRIGUES</a>
+  </div>
+</footer>
+
+<script>
+  // Calculadora Interativa em Tempo Real
+  const areaR = document.getElementById("areaRange"), areaN = document.getElementById("areaInput"), areaOut = document.getElementById("areaOut");
+  const desR = document.getElementById("desnivelRange"), desN = document.getElementById("desnivelInput"), desOut = document.getElementById("desnivelOut");
+  const descR = document.getElementById("descontoRange"), descN = document.getElementById("descontoInput"), descOut = document.getElementById("descontoOut");
+
+  function fmtBRL(v) {
+    const rounded = Math.round(v / 1000) * 1000;
+    return rounded > 0 ? "R$ " + rounded.toLocaleString("pt-BR") : "R$ 0";
+  }
+
+  function recalc() {
+    const area = Math.max(150, Math.min(2000, parseFloat(areaN.value) || 360));
+    const des = Math.max(1.0, Math.min(12.0, parseFloat(desN.value) || 3.5));
+    const desc = Math.max(0, Math.min(60, parseFloat(descN.value) || 25));
+
+    areaOut.textContent = `${Math.round(area)} m²`;
+    desOut.textContent = `${des.toFixed(1).replace(".", ",")} m`;
+    descOut.textContent = `${Math.round(desc)}%`;
+
+    // Modelo educativo calibrado SINAPI/CUB-SP (Atibaia/SP)
+    const testadaEst = Math.sqrt(area / 2.2);
+    const areaArrimo = testadaEst * des * 1.35;
+    const custoMin = Math.max(42000, areaArrimo * 1150 + des * 7500);
+    const custoMax = Math.max(68000, areaArrimo * 1680 + des * 11500);
+    const custoMed = (custoMin + custoMax) / 2;
+
+    // Estimativa de área construída base vs. pavimento inferior em cortes
+    const areaBase = Math.round(Math.min(area * 0.58, 220));
+    const ganhoM2 = Math.round(Math.min(areaBase * 0.45, Math.max(38, testadaEst * 5.8 * Math.min(1.4, des / 3.0))));
+    const custoObraBaseM2 = 4300;
+    const custoM2Aterro = Math.round((areaBase * custoObraBaseM2 + custoMed) / areaBase);
+    const custoM2Cortes = Math.round((areaBase * custoObraBaseM2 + custoMed * 0.72 + ganhoM2 * 2850) / (areaBase + ganhoM2));
+    const economiaPct = Math.max(6, Math.round((1 - custoM2Cortes / custoM2Aterro) * 100));
+
+    document.getElementById("resAterroCusto").textContent = `${fmtBRL(custoMin)} a ${fmtBRL(custoMax)}`;
+    document.getElementById("resAterroDetalhe").textContent =
+      `Para um lote de ${Math.round(area)} m² com ${des.toFixed(1).replace(".", ",")} m de desnível, aterrar tudo exige arrimo pesado e estacas profundas sem adicionar m² útil.`;
+
+    document.getElementById("resCortesGanho").textContent = `+${ganhoM2} m² de Área Útil Extra`;
+    document.getElementById("resCortesDetalhe").textContent =
+      `Encaixando um pavimento inferior nos patamares (total ~${areaBase + ganhoM2} m²), o custo médio por m² construído reduz cerca de ${economiaPct}% e entrega vista permanente.`;
+
+    document.getElementById("barAterroTxt").textContent = `R$ ${custoM2Aterro.toLocaleString("pt-BR")}/m²`;
+    document.getElementById("barCortesTxt").textContent = `R$ ${custoM2Cortes.toLocaleString("pt-BR")}/m² (-${economiaPct}%)`;
+    document.getElementById("barAterro").style.width = "92%";
+    document.getElementById("barCortes").style.width = `${Math.max(55, Math.round(92 * (custoM2Cortes / custoM2Aterro)))}%`;
+
+    const precoLoteEst = area * 950;
+    const ecoLote = precoLoteEst * (desc / 100);
+    document.getElementById("resResumo").textContent =
+      `Um desconto de ${Math.round(desc)}% num lote de referência (economia aprox. de ${fmtBRL(ecoLote)}) ${(ecoLote >= custoMin ? "absorve grande parte da infraestrutura" : "pode não cobrir um aterro bruto caro")} — por isso o projeto em cortes é o que protege sua margem.`;
+  }
+
+  function bindPair(rangeEl, numEl) {
+    rangeEl.addEventListener("input", () => { numEl.value = rangeEl.value; recalc(); });
+    numEl.addEventListener("input", () => { rangeEl.value = numEl.value; recalc(); });
+  }
+  bindPair(areaR, areaN);
+  bindPair(desR, desN);
+  bindPair(descR, descN);
+  recalc();
+
+  // Checklist Interativo com Persistência
+  const boxes = Array.from(document.querySelectorAll(".chk-box"));
+  const chkCount = document.getElementById("chkCount");
+  const chkFill = document.getElementById("chkFill");
+  function updateChecklist() {
+    let done = 0;
+    boxes.forEach((b) => {
+      const item = b.closest(".check-item");
+      if (b.checked) { done++; item.classList.add("checked"); }
+      else { item.classList.remove("checked"); }
+      try { localStorage.setItem(b.dataset.key, b.checked ? "1" : "0"); } catch (e) {}
+    });
+    chkCount.textContent = `Conferiu ${done} de ${boxes.length}`;
+    chkFill.style.width = `${(done / boxes.length) * 100}%`;
+  }
+  boxes.forEach((b) => {
+    try { if (localStorage.getItem(b.dataset.key) === "1") b.checked = true; } catch (e) {}
+    b.addEventListener("change", updateChecklist);
+  });
+  updateChecklist();
+</script>
+</body>
+</html>
