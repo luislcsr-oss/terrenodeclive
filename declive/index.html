@@ -22,7 +22,7 @@
     --muted: #B4BDCA;
   }
   * { box-sizing: border-box; margin: 0; padding: 0; }
-  html { scroll-behavior: smooth; background: var(--bg); color: var(--text); font-family: 'Inter', system-ui, -apple-system, sans-serif; }
+  html { scroll-behavior: smooth; color-scheme: dark; background: var(--bg); color: var(--text); font-family: 'Inter', system-ui, -apple-system, sans-serif; }
   body { background: var(--bg); color: var(--text); line-height: 1.62; -webkit-font-smoothing: antialiased; }
 
   h1, h2, h3, .anton {
@@ -257,7 +257,7 @@
   <div class="topbar-inner">
     <div>
       <div class="brand-name">LUIS CLAUDIO RODRIGUES</div>
-      <div class="brand-sub">GESTOR IMOBILIÁRIO · CRECI 338428-F · ATIBAIA</div>
+      <div class="brand-sub">CORRETOR DE IMÓVEIS · CRECI-SP 338428-F · ATIBAIA</div>
     </div>
     <nav class="anchors">
       <a href="#basico">01 · O Básico</a>
@@ -406,6 +406,7 @@
           <p class="res-detail" id="resResumo">
             Com 25% de desconto na compra do terreno, a economia inicial ajuda a financiar boa parte da engenharia — desde que você projete em cortes em vez de aterrar.
           </p>
+          <a class="btn-primary no-print" id="btnSimWa" style="width: 100%; margin-top: 14px; font-size: 0.86rem; padding: 11px 16px;" href="https://wa.me/5511981749220" target="_blank" rel="noopener">Enviar minha simulação no WhatsApp →</a>
         </div>
       </div>
     </div>
@@ -562,7 +563,7 @@
 <footer class="site-footer">
   <div class="container">
     <div class="footer-id">LUIS CLAUDIO RODRIGUES</div>
-    <div class="footer-creci">GESTOR IMOBILIÁRIO · CRECI 338428-F · ATIBAIA/SP</div>
+    <div class="footer-creci">CORRETOR DE IMÓVEIS · CRECI-SP 338428-F · ATIBAIA/SP</div>
     <p class="footer-legal">
       Aviso Educativo: Este guia interativo tem caráter estritamente informativo e educacional para apoio à decisão imobiliária. Valores de construção e contenção variam conforme características geotécnicas do solo, projeto arquitetônico e índices de mercado (SINAPI/CUB-SP). Sempre contrate engenheiro civil (CREA) e arquiteto (CAU) para projetos estruturais, sondagem SPT e execução de obra conforme as normas ABNT NBR 11682, NBR 6122 e NBR 6484.
     </p>
@@ -622,6 +623,12 @@
     const ecoLote = precoLoteEst * (desc / 100);
     document.getElementById("resResumo").textContent =
       `Um desconto de ${Math.round(desc)}% num lote de referência (economia aprox. de ${fmtBRL(ecoLote)}) ${(ecoLote >= custoMin ? "absorve grande parte da infraestrutura" : "pode não cobrir um aterro bruto caro")} — por isso o projeto em cortes é o que protege sua margem.`;
+
+    const btnSimWa = document.getElementById("btnSimWa");
+    if (btnSimWa) {
+      const msgWa = `Olá Luis Claudio! Fiz uma simulação no Guia Interativo de Terreno em Declive: lote de ${Math.round(area)} m², desnível de ${des.toFixed(1).replace(".", ",")} m e ${Math.round(desc)}% de desconto (aterro est. ${fmtBRL(custoMin)} a ${fmtBRL(custoMax)} vs. +${ganhoM2} m² em cortes). Gostaria de avaliar um terreno em Atibaia!`;
+      btnSimWa.href = `https://wa.me/5511981749220?text=${encodeURIComponent(msgWa)}`;
+    }
   }
 
   function bindPair(rangeEl, numEl) {
