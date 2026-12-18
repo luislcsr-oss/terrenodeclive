@@ -1,10 +1,18 @@
 [
   {
+    "slug": "kitnet",
+    "badge": "RENDA & PATRIMÔNIO",
+    "titulo": "Não Faz Kitnet. Faz 13 Aluguéis no Mesmo Terreno",
+    "descricao": "Salão de R$ 6 mil embaixo + 12 kitnets em dois andares (Atibaia). Maquete clicável, simulador completo vs. CDB com valorização separada abrindo em 0%, debate e checklist.",
+    "capa_rel": "img/capa.svg",
+    "atualizado_em": "2026-12-18"
+  },
+  {
     "slug": "declive",
     "badge": "ENGENHARIA & INVESTIMENTO",
     "titulo": "Antes de Comprar Terreno em Declive, Faça Esta Conta",
-    "descricao": "6 pilares técnicos (NBR 11682), Calculadora Interativa de Aterro vs. Cortes, comparativo em 7 critérios e checklist de 6 itens antes de assinar.",
+    "descricao": "6 pilares técnicos, Calculadora Interativa de Aterro vs. Cortes, comparativo em 7 critérios e checklist de 6 itens antes de assinar.",
     "capa_rel": "img/capa.jpg",
-    "atualizado_em": "2026-12-15"
+    "atualizado_em": "2026-12-18"
   }
 ]
