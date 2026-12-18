@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>13 Aluguéis em 1 Terreno (Salão + 12 Kitnets) | LUIS CLAUDIO RODRIGUES</title>
-<meta name="description" content="Revista interativa e simulador completo: salão de R$ 6 mil embaixo + 12 kitnets em 2 andares em Atibaia. Compare com CDB, teste terreno próprio e valorização separada abrindo em 0%." />
+<title>Guia Interativo: 13 Aluguéis em 1 Terreno (Salão + 12 Kitnets) | LUIS CLAUDIO RODRIGUES</title>
+<meta name="description" content="Não faz kitnet. Faz 13 aluguéis no mesmo terreno: salão de R$ 6 mil embaixo + 12 kitnets em dois andares em Atibaia. Simulador completo vs. CDB com valorização separada abrindo em 0%." />
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
@@ -13,13 +13,10 @@
     --bg: #0A0E14;
     --bg-alt: #0F151E;
     --card: #111823;
-    --card-2: #151E2C;
     --border: #1F2937;
     --accent: #FFC400;
     --accent-dim: rgba(255, 196, 0, 0.14);
     --emerald: #10B981;
-    --emerald-dim: rgba(16, 185, 129, 0.12);
-    --sky: #38BDF8;
     --danger: #E11D48;
     --text: #EDEFF3;
     --muted: #B4BDCA;
@@ -36,7 +33,7 @@
     line-height: 1.08;
   }
 
-  .container { max-width: 1120px; margin: 0 auto; padding: 0 24px; }
+  .container { max-width: 1080px; margin: 0 auto; padding: 0 24px; }
 
   /* HEADER FIXO */
   header.topbar {
@@ -47,297 +44,277 @@
   }
   .topbar-inner {
     display: flex; align-items: center; justify-content: space-between; gap: 16px;
-    padding: 14px 24px; max-width: 1120px; margin: 0 auto; flex-wrap: wrap;
+    padding: 14px 24px; max-width: 1080px; margin: 0 auto; flex-wrap: wrap;
   }
   .brand-name { font-family: 'Anton', sans-serif; font-size: 1.15rem; color: var(--text); letter-spacing: 0.05em; }
   .brand-sub { font-size: 0.72rem; color: var(--accent); font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; }
-  nav.anchors { display: flex; gap: 18px; align-items: center; }
-  nav.anchors a { color: var(--muted); text-decoration: none; font-size: 0.84rem; font-weight: 600; transition: color 0.2s; }
+  nav.anchors { display: flex; gap: 20px; align-items: center; }
+  nav.anchors a { color: var(--muted); text-decoration: none; font-size: 0.85rem; font-weight: 600; transition: color 0.2s; }
   nav.anchors a:hover { color: var(--accent); }
   .btn-ig-top {
     display: inline-flex; align-items: center; gap: 8px;
-    background: var(--accent); color: #0A0E14; font-weight: 800; font-size: 0.80rem;
+    background: var(--accent); color: #0A0E14; font-weight: 800; font-size: 0.82rem;
     padding: 9px 16px; border-radius: 999px; text-decoration: none; text-transform: uppercase;
     letter-spacing: 0.04em; transition: transform 0.18s, box-shadow 0.18s;
   }
   .btn-ig-top:hover { transform: translateY(-1px); box-shadow: 0 6px 20px rgba(255, 196, 0, 0.30); }
 
-  /* HERO */
+  /* HERO — MESMO PADRÃO EDITORIAL ELEGANTE DO GUIA DECLIVE */
   .hero {
-    padding: 58px 0 54px;
-    background: radial-gradient(circle at 82% 12%, rgba(255, 196, 0, 0.11), transparent 52%), var(--bg);
+    padding: 64px 0 56px;
+    background: radial-gradient(circle at 80% 10%, rgba(255, 196, 0, 0.10), transparent 55%), var(--bg);
     border-bottom: 1px solid var(--border);
   }
-  .hero-grid { display: grid; grid-template-columns: 1.05fr 0.95fr; gap: 36px; align-items: center; }
+  .hero-grid { display: grid; grid-template-columns: 1.05fr 0.95fr; gap: 38px; align-items: center; }
   .badge {
     display: inline-block; background: var(--accent-dim); color: var(--accent);
     border: 1px solid rgba(255, 196, 0, 0.45); border-radius: 999px;
     padding: 6px 14px; font-size: 0.74rem; font-weight: 800; letter-spacing: 0.10em;
     text-transform: uppercase; margin-bottom: 18px;
   }
-  .hero h1 { font-size: clamp(2.35rem, 4.8vw, 3.6rem); color: #FFFFFF; margin-bottom: 16px; }
+  .hero h1 { font-size: clamp(2.3rem, 5vw, 3.65rem); color: #FFFFFF; margin-bottom: 18px; }
   .hero h1 span { color: var(--accent); }
-  .hero-lead { color: var(--muted); font-size: 1.03rem; margin-bottom: 22px; max-width: 560px; }
-  .hero-kpis {
-    display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; margin-bottom: 24px;
-  }
-  .hero-kpi {
-    background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 12px 14px;
-  }
-  .hero-kpi small { display: block; font-size: 0.70rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.06em; color: var(--muted); }
-  .hero-kpi strong { font-family: 'Anton', sans-serif; font-size: 1.35rem; color: var(--accent); letter-spacing: 0.02em; }
-  .hero-kpi.green strong { color: var(--emerald); }
+  .hero-lead { color: var(--muted); font-size: 1.04rem; margin-bottom: 26px; max-width: 540px; }
   .hero-actions { display: flex; flex-wrap: wrap; gap: 12px; }
   .btn-primary {
     display: inline-flex; align-items: center; justify-content: center; gap: 8px;
-    background: var(--accent); color: #0A0E14; font-weight: 800; font-size: 0.90rem;
-    padding: 13px 20px; border-radius: 10px; text-decoration: none; border: none; cursor: pointer;
-    transition: all 0.2s;
+    background: var(--accent); color: #0A0E14; font-weight: 800; font-size: 0.92rem;
+    padding: 13px 22px; border-radius: 10px; text-decoration: none; border: none; cursor: pointer; transition: all 0.2s;
   }
   .btn-primary:hover { background: #ffd133; transform: translateY(-1px); }
   .btn-ghost {
     display: inline-flex; align-items: center; justify-content: center; gap: 8px;
     background: var(--card); color: var(--text); border: 1px solid var(--border);
-    font-weight: 700; font-size: 0.88rem; padding: 13px 18px; border-radius: 10px;
+    font-weight: 700; font-size: 0.90rem; padding: 13px 20px; border-radius: 10px;
     text-decoration: none; transition: all 0.2s; cursor: pointer;
   }
   .btn-ghost:hover { border-color: var(--accent); color: var(--accent); }
+  .hero-cover-wrap {
+    position: relative; border-radius: 16px; overflow: hidden;
+    border: 1px solid rgba(255, 196, 0, 0.35); box-shadow: 0 24px 60px rgba(0, 0, 0, 0.55);
+    background: var(--card);
+  }
+  .hero-cover-wrap img { display: block; width: 100%; height: auto; }
+  .hero-cover-caption {
+    padding: 13px 16px; background: rgba(10, 14, 20, 0.95); border-top: 1px solid var(--border);
+    font-size: 0.78rem; color: var(--muted); display: flex; justify-content: space-between; gap: 10px; flex-wrap: wrap;
+  }
+  .hero-cover-caption strong { color: var(--accent); }
 
-  /* MAQUETE INTERATIVA NO HERO */
-  .maquete-card {
-    background: var(--card); border: 1px solid rgba(255, 196, 0, 0.35); border-radius: 18px;
-    overflow: hidden; box-shadow: 0 24px 60px rgba(0, 0, 0, 0.52);
-  }
-  .maquete-top {
-    padding: 12px 16px; background: rgba(10, 14, 20, 0.95); border-bottom: 1px solid var(--border);
-    display: flex; justify-content: space-between; align-items: center; font-size: 0.76rem; color: var(--muted);
-  }
-  .maquete-top strong { color: var(--accent); }
-  .maquete-svg-wrap { padding: 12px 12px 4px; background: #0C121D; }
-  .maquete-svg-wrap svg { width: 100%; height: auto; display: block; }
-  .floor-layer { cursor: pointer; transition: opacity 0.22s ease, filter 0.22s ease; }
-  .floor-layer.dimmed { opacity: 0.26; }
-  .floor-layer.active { opacity: 1; filter: drop-shadow(0 0 8px rgba(255, 196, 0, 0.35)); }
-  .maquete-controls {
-    display: grid; grid-template-columns: repeat(4, 1fr); gap: 6px; padding: 10px 12px; background: #0E1522;
-    border-top: 1px solid var(--border);
-  }
-  .layer-btn {
-    background: var(--card); color: var(--muted); border: 1px solid var(--border); border-radius: 8px;
-    padding: 8px 6px; font-size: 0.72rem; font-weight: 700; cursor: pointer; transition: all 0.18s;
-  }
-  .layer-btn:hover { border-color: var(--accent); color: #FFF; }
-  .layer-btn.active { background: var(--accent); color: #0A0E14; border-color: var(--accent); font-weight: 800; }
-  .maquete-explain {
-    padding: 12px 16px; background: #0A0F18; border-top: 1px solid var(--border); font-size: 0.84rem; color: var(--muted);
-  }
-  .maquete-explain strong { color: #FFF; }
-
-  /* SEÇÕES */
-  section.block { padding: 66px 0; border-bottom: 1px solid var(--border); }
+  /* SEÇÕES ALTERNADAS */
+  section.block { padding: 68px 0; border-bottom: 1px solid var(--border); }
   section.block.alt { background: var(--bg-alt); }
   .sec-kicker {
-    color: var(--accent); font-size: 0.78rem; font-weight: 800; letter-spacing: 0.14em;
+    color: var(--accent); font-size: 0.80rem; font-weight: 800; letter-spacing: 0.14em;
     text-transform: uppercase; margin-bottom: 8px; display: block;
   }
-  .sec-title { font-size: clamp(1.85rem, 3.5vw, 2.6rem); color: #FFFFFF; margin-bottom: 12px; }
-  .sec-sub { color: var(--muted); font-size: 0.96rem; max-width: 720px; margin-bottom: 30px; }
+  .sec-title { font-size: clamp(1.9rem, 3.6vw, 2.65rem); color: #FFFFFF; margin-bottom: 12px; }
+  .sec-sub { color: var(--muted); font-size: 0.98rem; max-width: 700px; margin-bottom: 34px; }
 
-  /* 4 PILARES COMO FUNCIONA */
-  .cards-4 { display: grid; grid-template-columns: repeat(2, 1fr); gap: 18px; }
+  /* 01 · COMO FUNCIONA (6 CARDS NUMERADOS — MESMO GRID 3x2) */
+  .cards-6 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
   .card {
     background: var(--card); border: 1px solid var(--border); border-radius: 14px;
-    padding: 24px; transition: border-color 0.2s, transform 0.2s;
+    padding: 24px; transition: border-color 0.22s, transform 0.22s;
+    break-inside: avoid;
   }
   .card:hover { border-color: var(--accent); transform: translateY(-2px); }
-  .card-num { font-family: 'Anton', sans-serif; font-size: 1.85rem; color: var(--accent); line-height: 1; margin-bottom: 10px; display: inline-block; }
-  .card h3 { font-size: 1.24rem; color: #FFFFFF; margin-bottom: 8px; }
+  .card-num {
+    font-family: 'Anton', sans-serif; font-size: 1.9rem; color: var(--accent);
+    line-height: 1; margin-bottom: 12px; display: inline-block;
+  }
+  .card h3 { font-size: 1.25rem; color: #FFFFFF; margin-bottom: 10px; }
   .card p { font-size: 0.90rem; color: var(--muted); }
 
-  /* PRESETS DO SIMULADOR */
-  .presets-bar { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 22px; }
-  .preset-btn {
+  /* 02 · CALCULADORA INTERATIVA LIMPA E AREJADA */
+  .presets-row {
+    display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 20px;
+  }
+  .preset-chip {
     background: var(--card); color: var(--muted); border: 1px solid var(--border);
-    border-radius: 999px; padding: 9px 14px; font-size: 0.80rem; font-weight: 700;
+    border-radius: 999px; padding: 8px 14px; font-size: 0.80rem; font-weight: 700;
     cursor: pointer; transition: all 0.18s;
   }
-  .preset-btn:hover { border-color: var(--accent); color: #FFF; }
-  .preset-btn.active { background: var(--accent); color: #0A0E14; border-color: var(--accent); font-weight: 800; }
+  .preset-chip:hover { border-color: var(--accent); color: #FFFFFF; }
+  .preset-chip.active { background: var(--accent); color: #0A0E14; border-color: var(--accent); font-weight: 800; }
 
-  /* SHELL DO SIMULADOR */
-  .sim-grid { display: grid; grid-template-columns: 1.05fr 0.95fr; gap: 26px; align-items: start; }
-  .sim-panel {
-    background: var(--card); border: 1px solid var(--border); border-radius: 16px; padding: 22px;
+  .calc-shell {
+    background: var(--card); border: 1px solid var(--border); border-radius: 18px;
+    padding: 28px; display: grid; grid-template-columns: 0.95fr 1.05fr; gap: 30px;
+    break-inside: avoid;
   }
-  .panel-title {
-    font-size: 0.78rem; font-weight: 800; letter-spacing: 0.11em; text-transform: uppercase;
-    color: var(--accent); margin-bottom: 14px; display: flex; justify-content: space-between; align-items: center;
-  }
-  .toggle-own {
+  .own-toggle {
     display: flex; align-items: center; justify-content: space-between; gap: 12px;
     background: rgba(16, 185, 129, 0.08); border: 1px solid rgba(16, 185, 129, 0.35);
-    border-radius: 12px; padding: 12px 14px; margin-bottom: 16px; cursor: pointer;
+    border-radius: 12px; padding: 12px 15px; margin-bottom: 20px; cursor: pointer;
   }
-  .toggle-own span { font-size: 0.86rem; font-weight: 700; color: #FFFFFF; }
-  .toggle-own small { display: block; font-size: 0.76rem; color: #6EE7B7; font-weight: 500; }
-  .toggle-own input { width: 20px; height: 20px; accent-color: var(--emerald); cursor: pointer; }
+  .own-toggle strong { display: block; font-size: 0.88rem; color: #FFFFFF; }
+  .own-toggle span { font-size: 0.77rem; color: #6EE7B7; }
+  .own-toggle input { width: 20px; height: 20px; accent-color: var(--emerald); cursor: pointer; flex-shrink: 0; }
 
-  .fields-2 { display: grid; grid-template-columns: repeat(2, 1fr); gap: 12px; margin-bottom: 14px; }
-  .field { display: flex; flex-direction: column; gap: 5px; }
-  .field label { font-size: 0.76rem; font-weight: 700; color: var(--muted); }
-  .field input[type="number"] {
-    width: 100%; background: var(--bg); color: #FFF; border: 1px solid var(--border);
-    border-radius: 8px; padding: 9px 10px; font-weight: 700; font-size: 0.90rem;
+  .input-group { margin-bottom: 20px; }
+  .input-header { display: flex; justify-content: space-between; align-items: baseline; margin-bottom: 8px; gap: 8px; }
+  .input-header label { font-size: 0.88rem; font-weight: 700; color: var(--text); }
+  .input-val { font-family: 'Anton', sans-serif; font-size: 1.25rem; color: var(--accent); }
+  .input-row { display: flex; gap: 12px; align-items: center; }
+  input[type="range"] { flex: 1; accent-color: var(--accent); cursor: pointer; height: 6px; }
+  input[type="number"] {
+    width: 102px; background: var(--bg); color: var(--text); border: 1px solid var(--border);
+    border-radius: 8px; padding: 8px 10px; font-weight: 700; font-size: 0.90rem; text-align: right;
   }
-  .field input[type="number"]:focus { outline: none; border-color: var(--accent); }
-  .field input:disabled { opacity: 0.45; cursor: not-allowed; }
-  .divider { height: 1px; background: var(--border); margin: 16px 0; }
+  input[type="number"]:focus { outline: none; border-color: var(--accent); }
+  input:disabled { opacity: 0.42; cursor: not-allowed; }
+  .field-hint { font-size: 0.75rem; color: #8B96A8; margin-top: 5px; display: block; }
 
-  /* CAMADA SEPARADA DE VALORIZAÇÃO (ABRE EM 0%) */
-  .val-box {
-    background: linear-gradient(180deg, rgba(56, 189, 248, 0.07), rgba(15, 21, 30, 0.8));
-    border: 1px solid rgba(56, 189, 248, 0.35); border-radius: 12px; padding: 16px; margin-top: 14px;
+  /* ACCORDION DISCRETO PARA AJUSTES AVANÇADOS */
+  details.adv-panel {
+    margin: 16px 0 18px; background: var(--bg); border: 1px solid var(--border);
+    border-radius: 12px; padding: 12px 14px;
   }
-  .val-head { display: flex; justify-content: space-between; align-items: center; margin-bottom: 6px; gap: 10px; }
-  .val-tag { font-size: 0.72rem; font-weight: 800; letter-spacing: 0.08em; text-transform: uppercase; color: var(--sky); }
-  .val-num { font-family: 'Anton', sans-serif; font-size: 1.35rem; color: var(--sky); }
-  .val-box input[type="range"] { width: 100%; accent-color: var(--sky); cursor: pointer; margin: 6px 0 8px; }
-  .val-note { font-size: 0.78rem; color: var(--muted); line-height: 1.5; }
+  details.adv-panel summary {
+    cursor: pointer; font-size: 0.82rem; font-weight: 700; color: var(--accent);
+    list-style: none; display: flex; justify-content: space-between; align-items: center;
+  }
+  details.adv-panel summary::-webkit-details-marker { display: none; }
+  details.adv-panel summary::after { content: "+"; font-size: 1.1rem; font-weight: 800; }
+  details.adv-panel[open] summary::after { content: "−"; }
+  .adv-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 10px; margin-top: 14px; }
+  .adv-field { display: flex; flex-direction: column; gap: 4px; }
+  .adv-field label { font-size: 0.74rem; font-weight: 600; color: var(--muted); }
+  .adv-field input[type="number"] { width: 100%; text-align: left; padding: 7px 9px; font-size: 0.86rem; }
 
-  /* RESULTADOS AO VIVO */
-  .results-stack { display: flex; flex-direction: column; gap: 14px; position: sticky; top: 82px; }
-  .kpi-grid-2 { display: grid; grid-template-columns: repeat(2, 1fr); gap: 12px; }
-  .kpi-box {
-    background: var(--bg); border: 1px solid var(--border); border-radius: 12px; padding: 15px 16px;
-  }
-  .kpi-box.highlight { border-color: rgba(255, 196, 0, 0.55); background: rgba(255, 196, 0, 0.05); }
-  .kpi-box.emerald { border-color: rgba(16, 185, 129, 0.55); background: rgba(16, 185, 129, 0.06); }
-  .kpi-label { font-size: 0.72rem; font-weight: 800; letter-spacing: 0.07em; text-transform: uppercase; color: var(--muted); display: block; margin-bottom: 4px; }
-  .kpi-val { font-family: 'Anton', sans-serif; font-size: 1.65rem; color: #FFF; line-height: 1.1; }
-  .kpi-box.highlight .kpi-val { color: var(--accent); }
-  .kpi-box.emerald .kpi-val { color: var(--emerald); }
-  .kpi-sub { font-size: 0.76rem; color: var(--muted); margin-top: 4px; display: block; }
+  .bar-wrap { margin-top: 8px; }
+  .bar-label { display: flex; justify-content: space-between; font-size: 0.78rem; font-weight: 700; color: var(--muted); margin-bottom: 5px; }
+  .bar-track { height: 12px; background: #1A2332; border-radius: 999px; overflow: hidden; margin-bottom: 10px; }
+  .bar-fill-gold { height: 100%; background: linear-gradient(90deg, #FFC400, #10B981); border-radius: 999px; transition: width 0.35s ease; }
+  .bar-fill-muted { height: 100%; background: linear-gradient(90deg, #64748B, #94A3B8); border-radius: 999px; transition: width 0.35s ease; }
 
-  .cdb-card {
-    background: var(--bg); border: 1px solid var(--border); border-radius: 12px; padding: 16px;
+  .calc-results { display: flex; flex-direction: column; gap: 16px; }
+  .res-box {
+    background: var(--bg); border: 1px solid var(--border); border-radius: 12px; padding: 18px 20px;
   }
-  .bar-row { margin-bottom: 10px; }
-  .bar-meta { display: flex; justify-content: space-between; font-size: 0.78rem; font-weight: 700; margin-bottom: 5px; }
-  .bar-track { height: 12px; background: #1A2332; border-radius: 999px; overflow: hidden; }
-  .bar-fill-imovel { height: 100%; background: linear-gradient(90deg, #FFC400, #10B981); border-radius: 999px; transition: width 0.3s ease; }
-  .bar-fill-cdb { height: 100%; background: linear-gradient(90deg, #64748B, #94A3B8); border-radius: 999px; transition: width 0.3s ease; }
-  .verdict-pill {
-    margin-top: 10px; padding: 10px 12px; border-radius: 10px; font-size: 0.82rem; font-weight: 600;
-    background: rgba(255, 196, 0, 0.08); border: 1px solid rgba(255, 196, 0, 0.35); color: #FDE68A;
-  }
-  .verdict-pill.win { background: var(--emerald-dim); border-color: rgba(16, 185, 129, 0.45); color: #A7F3D0; }
-  .verdict-pill.lose { background: rgba(225, 29, 72, 0.10); border-color: rgba(225, 29, 72, 0.40); color: #FECDD3; }
+  .res-box.danger { border-left: 4px solid var(--danger); }
+  .res-box.winner { border: 1px solid rgba(255, 196, 0, 0.55); border-left: 4px solid var(--emerald); }
+  .res-tag { font-size: 0.72rem; font-weight: 800; letter-spacing: 0.1em; text-transform: uppercase; margin-bottom: 6px; display: block; color: var(--accent); }
+  .res-box.danger .res-tag { color: #FDA4AF; }
+  .res-box.winner .res-tag { color: #34D399; }
+  .res-big { font-family: 'Anton', sans-serif; font-size: 1.85rem; color: #FFFFFF; margin-bottom: 6px; line-height: 1.1; }
+  .res-box.winner .res-big { color: var(--accent); }
+  .res-detail { font-size: 0.86rem; color: var(--muted); }
+  .res-detail strong { color: #FFFFFF; }
 
-  .val-result-card {
-    background: rgba(56, 189, 248, 0.06); border: 1px dashed rgba(56, 189, 248, 0.45);
-    border-radius: 12px; padding: 14px 16px; font-size: 0.82rem; color: #BAE6FD;
+  .calc-disclaimer {
+    margin-top: 18px; font-size: 0.78rem; color: #8B96A8; background: rgba(15, 21, 30, 0.7);
+    border: 1px solid var(--border); border-radius: 10px; padding: 12px 14px;
   }
-  .val-result-card strong { color: #FFFFFF; }
 
-  /* TABELAS */
-  .table-wrap { overflow-x: auto; border-radius: 14px; border: 1px solid var(--border); background: var(--card); margin-bottom: 24px; }
+  /* 03 · TABELA COMPARATIVA */
+  .table-wrap { overflow-x: auto; border-radius: 14px; border: 1px solid var(--border); background: var(--card); break-inside: avoid; margin-bottom: 22px; }
   table.comp-table { width: 100%; border-collapse: collapse; min-width: 680px; }
-  table.comp-table th, table.comp-table td { padding: 14px 16px; text-align: left; border-bottom: 1px solid var(--border); font-size: 0.88rem; }
+  table.comp-table th, table.comp-table td { padding: 15px 17px; text-align: left; border-bottom: 1px solid var(--border); font-size: 0.90rem; }
   table.comp-table thead th {
-    background: #0D131C; font-family: 'Anton', sans-serif; font-size: 0.98rem; letter-spacing: 0.04em; color: #FFFFFF;
+    background: #0D131C; font-family: 'Anton', sans-serif; font-size: 1.02rem; letter-spacing: 0.05em; color: #FFFFFF;
   }
-  table.comp-table tbody td { color: var(--muted); }
+  table.comp-table thead th.col-win { color: #0A0E14; background: var(--accent); }
   table.comp-table tbody td:first-child { font-weight: 700; color: #FFFFFF; }
-  table.comp-table tbody tr.row-main { background: rgba(255, 196, 0, 0.08); }
-  table.comp-table tbody tr.row-main td { color: #FFFFFF; font-weight: 700; }
-  table.comp-table tbody tr.row-win { background: rgba(16, 185, 129, 0.09); }
-  table.comp-table tbody tr.row-win td { color: #D1FAE5; font-weight: 700; }
+  table.comp-table tbody td { color: var(--muted); }
+  table.comp-table tbody td.col-win { background: rgba(255, 196, 0, 0.07); color: #EDEFF3; font-weight: 600; }
+  table.comp-table tbody tr.hl-gold td { background: rgba(255, 196, 0, 0.08); color: #FFFFFF; font-weight: 700; }
+  table.comp-table tbody tr.hl-green td { background: rgba(16, 185, 129, 0.09); color: #D1FAE5; font-weight: 700; }
   table.comp-table tbody tr:last-child td { border-bottom: none; }
 
-  /* SEÇÃO GANCHO DEBATE: ESQUECI DE ALGO? COMENTA & COMPARTILHA */
-  .debate-shell {
-    background: linear-gradient(135deg, #151D2C 0%, #0E141F 100%);
-    border: 2px solid rgba(255, 196, 0, 0.50); border-radius: 20px; padding: 32px;
+  /* 04 · DEBATE EDITORIAL ("ESQUECI DE ALGO NA CONTA?") */
+  .debate-card {
+    background: var(--card); border: 1px solid var(--border); border-radius: 18px; padding: 28px;
   }
-  .objections-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 12px; margin-bottom: 20px; }
-  .obj-btn {
-    text-align: left; background: var(--card); border: 1px solid var(--border); border-radius: 12px;
-    padding: 15px 16px; cursor: pointer; transition: all 0.18s; color: #FFF;
+  .obj-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; margin-bottom: 20px; }
+  .obj-chip {
+    text-align: left; background: var(--bg); border: 1px solid var(--border); border-radius: 12px;
+    padding: 15px 16px; cursor: pointer; transition: all 0.18s; color: var(--text);
   }
-  .obj-btn:hover { border-color: var(--accent); transform: translateY(-1px); }
-  .obj-btn.active { border-color: var(--accent); background: rgba(255, 196, 0, 0.10); }
-  .obj-q { display: block; font-weight: 800; font-size: 0.92rem; margin-bottom: 4px; }
-  .obj-hint { display: block; font-size: 0.76rem; color: var(--accent); font-weight: 700; }
-  .obj-answer-box {
-    background: var(--bg); border: 1px solid var(--border); border-left: 4px solid var(--accent);
-    border-radius: 12px; padding: 18px 20px; margin-bottom: 22px;
-  }
-  .obj-answer-box h4 { font-size: 0.95rem; color: var(--accent); margin-bottom: 6px; font-weight: 800; }
-  .obj-answer-box p { font-size: 0.90rem; color: var(--text); margin-bottom: 12px; }
-  .obj-mini-actions { display: flex; flex-wrap: wrap; gap: 10px; }
+  .obj-chip:hover { border-color: var(--accent); transform: translateY(-1px); }
+  .obj-chip.active { border-color: var(--accent); background: rgba(255, 196, 0, 0.08); }
+  .obj-chip strong { display: block; font-size: 0.88rem; line-height: 1.38; margin-bottom: 6px; color: #FFFFFF; }
+  .obj-chip span { font-size: 0.74rem; color: var(--accent); font-weight: 700; }
 
-  .share-challenge {
+  .obj-response {
+    background: var(--bg); border: 1px solid var(--border); border-left: 4px solid var(--accent);
+    border-radius: 12px; padding: 20px 22px; margin-bottom: 20px;
+  }
+  .obj-response h3 { font-size: 1.18rem; color: var(--accent); margin-bottom: 8px; }
+  .obj-response p { font-size: 0.92rem; color: var(--text); margin-bottom: 14px; }
+
+  .debate-footer {
     display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px;
-    background: rgba(16, 185, 129, 0.08); border: 1px solid rgba(16, 185, 129, 0.35);
-    border-radius: 14px; padding: 18px 20px;
+    padding-top: 18px; border-top: 1px solid var(--border);
   }
-  .share-challenge h3 { font-size: 1.25rem; color: #FFF; margin-bottom: 4px; }
-  .share-challenge p { font-size: 0.86rem; color: var(--muted); max-width: 560px; }
-  .share-btns { display: flex; flex-wrap: wrap; gap: 10px; }
-  .toast {
-    display: inline-block; margin-left: 8px; font-size: 0.80rem; font-weight: 700; color: var(--emerald);
-    opacity: 0; transition: opacity 0.25s;
-  }
+  .debate-footer p { font-size: 0.88rem; color: var(--muted); max-width: 520px; }
+  .debate-footer p strong { color: #FFFFFF; }
+  .toast { display: inline-block; margin-left: 6px; font-size: 0.78rem; color: var(--emerald); font-weight: 800; opacity: 0; transition: opacity 0.25s; }
   .toast.show { opacity: 1; }
 
-  /* CHECKLIST */
+  /* 05 · CHECKLIST INTERATIVO */
   .progress-card {
     background: var(--card); border: 1px solid var(--border); border-radius: 14px;
-    padding: 18px 22px; margin-bottom: 18px; display: flex; flex-direction: column; gap: 10px;
+    padding: 18px 22px; margin-bottom: 20px; display: flex; flex-direction: column; gap: 10px;
   }
   .progress-top { display: flex; justify-content: space-between; align-items: center; }
   .progress-count { font-family: 'Anton', sans-serif; font-size: 1.35rem; color: var(--accent); }
   .progress-bar-bg { height: 10px; background: #1B2433; border-radius: 999px; overflow: hidden; }
   .progress-bar-fill { height: 100%; width: 0%; background: linear-gradient(90deg, var(--accent), var(--emerald)); transition: width 0.25s ease; }
+
   .checklist-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 14px; }
   .check-item {
     display: flex; align-items: flex-start; gap: 14px; cursor: pointer;
     background: var(--card); border: 1px solid var(--border); border-radius: 12px;
-    padding: 18px; transition: border-color 0.2s, background 0.2s;
+    padding: 18px; transition: border-color 0.2s, background 0.2s; break-inside: avoid;
   }
   .check-item:hover { border-color: var(--accent); }
   .check-item.checked { border-color: var(--emerald); background: rgba(16, 185, 129, 0.08); }
-  .check-item input[type="checkbox"] { width: 22px; height: 22px; margin-top: 2px; accent-color: var(--emerald); cursor: pointer; flex-shrink: 0; }
-  .check-title { font-weight: 800; color: #FFFFFF; font-size: 0.94rem; margin-bottom: 4px; display: block; }
-  .check-desc { font-size: 0.83rem; color: var(--muted); display: block; }
+  .check-item input[type="checkbox"] {
+    width: 22px; height: 22px; margin-top: 2px; accent-color: var(--emerald); cursor: pointer; flex-shrink: 0;
+  }
+  .check-title { font-weight: 800; color: #FFFFFF; font-size: 0.96rem; margin-bottom: 4px; display: block; }
+  .check-desc { font-size: 0.84rem; color: var(--muted); display: block; }
 
-  /* CTA FINAL & RODAPÉ */
+  /* CTA FINAL */
   .cta-box {
     background: linear-gradient(135deg, #131B29 0%, #0E1520 100%);
-    border: 2px solid var(--accent); border-radius: 20px; padding: 40px 32px;
-    text-align: center; box-shadow: 0 24px 60px rgba(0, 0, 0, 0.45);
+    border: 2px solid var(--accent); border-radius: 20px; padding: 44px 36px;
+    text-align: center; box-shadow: 0 24px 60px rgba(0, 0, 0, 0.45); break-inside: avoid;
   }
-  .cta-box h2 { font-size: clamp(1.9rem, 3.8vw, 2.8rem); color: #FFFFFF; margin-bottom: 12px; }
+  .cta-box h2 { font-size: clamp(2rem, 4vw, 2.9rem); color: #FFFFFF; margin-bottom: 14px; }
   .cta-box h2 span { color: var(--accent); }
-  .cta-box p { color: var(--muted); max-width: 660px; margin: 0 auto 24px; font-size: 0.98rem; }
-  .cta-buttons { display: flex; justify-content: center; flex-wrap: wrap; gap: 12px; }
+  .cta-box p { color: var(--muted); max-width: 640px; margin: 0 auto 28px; font-size: 1rem; }
+  .cta-buttons { display: flex; justify-content: center; flex-wrap: wrap; gap: 14px; }
 
+  /* RODAPÉ */
   footer.site-footer {
-    padding: 38px 0 46px; background: #070A0F; text-align: center; border-top: 1px solid var(--border);
+    padding: 40px 0 48px; background: #070A0F; text-align: center;
+    border-top: 1px solid var(--border);
   }
   .footer-id { font-family: 'Anton', sans-serif; font-size: 1.15rem; color: var(--text); letter-spacing: 0.06em; margin-bottom: 6px; }
-  .footer-creci { color: var(--accent); font-size: 0.82rem; font-weight: 700; letter-spacing: 0.08em; margin-bottom: 14px; }
-  .footer-legal { color: #7C8798; font-size: 0.78rem; max-width: 820px; margin: 0 auto; line-height: 1.55; }
+  .footer-creci { color: var(--accent); font-size: 0.82rem; font-weight: 700; letter-spacing: 0.08em; margin-bottom: 16px; }
+  .footer-legal { color: #7C8798; font-size: 0.78rem; max-width: 780px; margin: 0 auto; line-height: 1.55; }
   .hub-back { display: inline-block; margin-top: 16px; color: var(--accent); font-size: 0.84rem; font-weight: 700; text-decoration: none; }
 
-  @media (max-width: 900px) {
-    .hero-grid, .sim-grid, .cards-4, .objections-grid, .checklist-grid { grid-template-columns: 1fr; }
-    .results-stack { position: static; }
+  @media (max-width: 860px) {
+    .hero-grid, .calc-shell, .cards-6, .obj-grid, .checklist-grid, .adv-grid { grid-template-columns: 1fr; }
     nav.anchors { display: none; }
-    .maquete-controls { grid-template-columns: repeat(2, 1fr); }
-    .hero-kpis { grid-template-columns: 1fr; }
-    .fields-2, .kpi-grid-2 { grid-template-columns: 1fr; }
-    .debate-shell { padding: 22px 18px; }
+    .debate-card { padding: 20px; }
+  }
+
+  @media print {
+    @page { size: A4 portrait; margin: 0; }
+    html, body { background: #0A0E14 !important; -webkit-print-color-adjust: exact !important; print-color-adjust: exact !important; }
+    header.topbar { position: static; }
+    nav.anchors, .no-print { display: none !important; }
+    .hero { padding: 28px 0 32px; break-after: page; page-break-after: always; }
+    section.block { padding: 28px 0 24px; break-before: page; page-break-before: always; }
+    .cards-6 { grid-template-columns: repeat(2, 1fr); gap: 14px; }
+    .calc-shell { grid-template-columns: 0.95fr 1.05fr; padding: 20px; gap: 20px; }
+    .checklist-grid { grid-template-columns: repeat(2, 1fr); gap: 12px; }
+    .card, .calc-shell, .table-wrap, .cta-box, .check-item, footer.site-footer { break-inside: avoid; page-break-inside: avoid; }
   }
 </style>
 </head>
@@ -351,7 +328,7 @@
     </div>
     <nav class="anchors">
       <a href="#como-funciona">01 · Como Funciona</a>
-      <a href="#simulador">02 · Simulador</a>
+      <a href="#calculadora">02 · Simulador</a>
       <a href="#comparativo">03 · Escala &amp; CDB</a>
       <a href="#debate">04 · Esqueci Algo?</a>
       <a href="#checklist">05 · Checklist</a>
@@ -363,110 +340,21 @@
 <section class="hero">
   <div class="container hero-grid">
     <div>
-      <span class="badge">REVISTA INTERATIVA · 13 ALUGUÉIS EM 1 TERRENO · ATIBAIA</span>
+      <span class="badge">GUIA INTERATIVO · RENDA &amp; PATRIMÔNIO · ATIBAIA</span>
       <h1>NÃO FAZ KITNET. FAZ <span>13 ALUGUÉIS</span> NO MESMO TERRENO.</h1>
       <p class="hero-lead">
-        Salão comercial de 135 m² a R$ 6.000/mês embaixo + 12 kitnets em dois andares em cima, com o terreno de esquina em declive (R$ 400 mil) já na conta. Entenda o desenho dos <strong>2 térreos em 2 ruas</strong>, teste seus próprios números e compare sem maquiagem com o CDB.
+        Numa esquina em declive em rua comercial boa de Atibaia, um andar só de kitnets perde pro CDB. O jogo vira quando você escala: salão de R$ 6.000/mês embaixo + 12 kitnets em dois andares em cima — dois térreos, duas ruas e 13 rendas no mesmo lote.
       </p>
-      <div class="hero-kpis">
-        <div class="hero-kpi">
-          <small>Renda Bruta (13 rendas)</small>
-          <strong>R$ 24.000/mês</strong>
-        </div>
-        <div class="hero-kpi green">
-          <small>Líquido Est. (pré-IR)</small>
-          <strong>≈ R$ 17.900/mês</strong>
-        </div>
-        <div class="hero-kpi">
-          <small>Com Terreno Próprio</small>
-          <strong>13,1% ao ano</strong>
-        </div>
-      </div>
-      <div class="hero-actions">
-        <a class="btn-primary" href="#simulador">Testar com Meus Números ↓</a>
-        <a class="btn-ghost" href="#debate">Esqueci de algo na conta? 👇</a>
+      <div class="hero-actions no-print">
+        <a class="btn-primary" href="#calculadora">Simular com Meus Números ↓</a>
+        <a class="btn-ghost" href="#debate">Esqueci de algo na conta?</a>
       </div>
     </div>
-
-    <div class="maquete-card">
-      <div class="maquete-top">
-        <span>Corte da Esquina (12 m × 30 m) · <strong>Clique nos pavimentos</strong></span>
-        <span>2 Térreos · 2 Ruas</span>
-      </div>
-      <div class="maquete-svg-wrap">
-        <svg viewBox="0 0 640 370" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Desenho do terreno de esquina em declive com rua lateral em subida à esquerda, salão embaixo para a rua principal e dois andares de kitnets em cima">
-          <defs>
-            <linearGradient id="winLit" x1="0%" y1="0%" x2="0%" y2="100%">
-              <stop offset="0%" stop-color="#FFE680"/>
-              <stop offset="100%" stop-color="#F59E0B"/>
-            </linearGradient>
-          </defs>
-          <!-- Fundo e declive -->
-          <rect width="640" height="370" fill="#0C121D"/>
-          <!-- Rua lateral em subida à esquerda -->
-          <polygon points="18,225 190,152 190,322 18,322" fill="#162032" stroke="#334155" stroke-width="1.5"/>
-          <path d="M34,308 L176,170" stroke="#64748B" stroke-width="2" stroke-dasharray="6 5"/>
-          <text x="36" y="206" fill="#94A3B8" font-family="Inter,sans-serif" font-size="11" font-weight="800" transform="rotate(-22 36 206)">RUA LATERAL ↑ (ESQUERDA)</text>
-
-          <!-- Rua principal parte baixa -->
-          <polygon points="120,322 622,322 622,358 95,358" fill="#101827" stroke="#334155" stroke-width="1.5"/>
-          <line x1="150" y1="340" x2="595" y2="340" stroke="#475569" stroke-width="2" stroke-dasharray="12 9"/>
-          <text x="385" y="345" text-anchor="middle" fill="#CBD5E1" font-family="Inter,sans-serif" font-size="11" font-weight="800" letter-spacing="1.2">RUA PRINCIPAL · PARTE BAIXA</text>
-
-          <!-- Cobertura -->
-          <rect x="184" y="42" width="406" height="12" rx="3" fill="#334155"/>
-
-          <!-- 2º ANDAR: 6 KITNETS -->
-          <g id="svgLayer2" class="floor-layer active" onclick="selectLayer('andar2')">
-            <rect x="190" y="54" width="394" height="84" rx="4" fill="#23314A" stroke="#38BDF8" stroke-width="2"/>
-            <g fill="url(#winLit)">
-              <rect x="208" y="74" width="46" height="38" rx="3"/>
-              <rect x="270" y="74" width="46" height="38" rx="3"/>
-              <rect x="332" y="74" width="46" height="38" rx="3"/>
-              <rect x="394" y="74" width="46" height="38" rx="3"/>
-              <rect x="456" y="74" width="46" height="38" rx="3"/>
-              <rect x="518" y="74" width="46" height="38" rx="3"/>
-            </g>
-            <text x="576" y="128" text-anchor="end" fill="#BAE6FD" font-family="Inter,sans-serif" font-size="11" font-weight="800">2º ANDAR · 6 KITNETS (+1 lance)</text>
-          </g>
-
-          <!-- 1º ANDAR: 6 KITNETS (ENTRADA TÉRREA PELA PARTE ALTA) -->
-          <g id="svgLayer1" class="floor-layer active" onclick="selectLayer('andar1')">
-            <rect x="190" y="142" width="394" height="84" rx="4" fill="#1C283D" stroke="#10B981" stroke-width="2"/>
-            <g fill="url(#winLit)">
-              <rect x="208" y="162" width="46" height="38" rx="3"/>
-              <rect x="270" y="162" width="46" height="38" rx="3"/>
-              <rect x="332" y="162" width="46" height="38" rx="3"/>
-              <rect x="394" y="162" width="46" height="38" rx="3"/>
-              <rect x="456" y="162" width="46" height="38" rx="3"/>
-              <rect x="518" y="162" width="46" height="38" rx="3"/>
-            </g>
-            <!-- Seta entrada térrea pela rua lateral -->
-            <rect x="112" y="162" width="76" height="22" rx="4" fill="#10B981"/>
-            <text x="150" y="177" text-anchor="middle" fill="#052E16" font-family="Inter,sans-serif" font-size="10" font-weight="900">TÉRREO 2 →</text>
-            <text x="576" y="216" text-anchor="end" fill="#A7F3D0" font-family="Inter,sans-serif" font-size="11" font-weight="800">1º ANDAR · 6 KITNETS (sem escada)</text>
-          </g>
-
-          <!-- SALÃO COMERCIAL EMBAIXO -->
-          <g id="svgLayerSalao" class="floor-layer active" onclick="selectLayer('salao')">
-            <rect x="190" y="230" width="394" height="92" rx="4" fill="#162030" stroke="#FFC400" stroke-width="2.2"/>
-            <rect x="208" y="246" width="218" height="74" rx="3" fill="url(#winLit)" opacity="0.90"/>
-            <line x1="280" y1="246" x2="280" y2="320" stroke="#162030" stroke-width="4"/>
-            <line x1="354" y1="246" x2="354" y2="320" stroke="#162030" stroke-width="4"/>
-            <rect x="438" y="250" width="132" height="66" rx="4" fill="#0A0E14" stroke="#FFC400" stroke-width="1.4"/>
-            <text x="504" y="276" text-anchor="middle" fill="#FFC400" font-family="Anton,Impact,sans-serif" font-size="15">SALÃO 135 m²</text>
-            <text x="504" y="299" text-anchor="middle" fill="#FFFFFF" font-family="Inter,sans-serif" font-size="13" font-weight="800">R$ 6.000/mês</text>
-          </g>
-        </svg>
-      </div>
-      <div class="maquete-controls">
-        <button class="layer-btn active" data-layer="todos" onclick="selectLayer('todos')">13 Rendas</button>
-        <button class="layer-btn" data-layer="salao" onclick="selectLayer('salao')">Salão (Térreo 1)</button>
-        <button class="layer-btn" data-layer="andar1" onclick="selectLayer('andar1')">1º Andar (6)</button>
-        <button class="layer-btn" data-layer="andar2" onclick="selectLayer('andar2')">2º Andar (6)</button>
-      </div>
-      <div class="maquete-explain" id="maqueteExplain">
-        <strong>Visão completa (13 rendas):</strong> esquina em declive de 12 m × 30 m (360 m²). Rua principal embaixo para o salão comercial e rua lateral em subida à esquerda dando entrada independente às 12 kitnets.
+    <div class="hero-cover-wrap">
+      <img src="img/capa.jpg" alt="Maquete arquitetônica de prédio de uso misto em terreno de esquina em declive com salão comercial embaixo para a rua principal e dois andares de kitnets em cima com acesso pela rua lateral" />
+      <div class="hero-cover-caption">
+        <span>Esquina 12×30 m · <strong>2 Térreos, 2 Ruas</strong></span>
+        <span>Salão R$ 6 mil + 12 Kitnets</span>
       </div>
     </div>
   </div>
@@ -474,243 +362,218 @@
 
 <section class="block alt" id="como-funciona">
   <div class="container">
-    <span class="sec-kicker">01 · COMO ESSA ENGENHARIA DE RENDA FUNCIONA NA PRÁTICA</span>
-    <h2 class="sec-title">POR QUE 1 ANDAR PERDE E 2 ANDARES MUDAM O JOGO</h2>
-    <p class="sec-sub">Sem termos difíceis e sem esconder o preço do terreno: entenda em 4 passos como o declive vira multiplicador de aluguel em Atibaia.</p>
+    <span class="sec-kicker">01 · COMO ESSA CONTA FUNCIONA NA PRÁTICA</span>
+    <h2 class="sec-title">6 PILARES DOS 13 ALUGUÉIS EM 1 TERRENO</h2>
+    <p class="sec-sub">Entenda em 2 minutos como o declive da esquina cria dois acessos térreos e por que escalar para o segundo andar muda o retorno.</p>
 
-    <div class="cards-4">
+    <div class="cards-6">
       <article class="card">
         <span class="card-num">01</span>
         <h3>Dois Térreos, Duas Ruas</h3>
-        <p>Na esquina em declive (12 m × 30 m), o salão comercial abre vitrine direto para a rua principal na parte baixa. Pela rua lateral que sobe à esquerda, o 1º andar das kitnets entra no nível térreo, sem escada, e o 2º andar sobe apenas um lance — cada uso com sua entrada independente.</p>
+        <p>Olhando o lote de frente (12 m × 30 m), o salão abre vitrine direto para a rua principal na parte baixa. Pela rua lateral que sobe à esquerda, o 1º andar das kitnets entra no nível térreo, sem escada, e o 2º andar sobe apenas um lance.</p>
       </article>
       <article class="card">
         <span class="card-num">02</span>
-        <h3>O Salão de R$ 6.000/mês Ancora Tudo</h3>
-        <p>Em rua comercial boa de Atibaia, um salão de 120 a 150 m² aluga na faixa real de R$ 6.000/mês (usamos 135 m² no exemplo para não inflar). No contrato comercial típico, o inquilino arca com IPTU e manutenção corrente — trazendo previsibilidade ao caixa.</p>
+        <h3>Salão de R$ 6 mil Ancora o Caixa</h3>
+        <p>Em rua comercial boa de Atibaia, um salão de 120 a 150 m² aluga na faixa real de R$ 6.000/mês (usamos 135 m² para não inflar). No contrato típico comercial, o inquilino arca com IPTU e manutenção corrente.</p>
       </article>
       <article class="card">
         <span class="card-num">03</span>
-        <h3>Escala Dilui o Terreno de R$ 400 mil</h3>
-        <p>Com o terreno de R$ 400 mil na conta, 1 andar só (6 kitnets + salão) rende <strong>9,6% ao ano</strong> e perde pro CDB. Quando você sobe o 2º andar (12 kitnets + salão), o mesmo terreno e a mesma fundação sustentam <strong>13 rendas</strong>: R$ 24.000 brutos e ≈ R$ 17.900 líquidos pré-IR (<strong>10,6% a.a.</strong> — ou <strong>13,1% a.a.</strong> se o terreno já for seu).</p>
+        <h3>Por que 1 Andar Perde</h3>
+        <p>Colocando o terreno de R$ 400 mil desde o início, 1 andar só (6 kitnets + salão) soma R$ 1.427.000 investidos e rende 9,6% ao ano pré-IR — abaixo do CDB líquido atual. É aqui que a maioria desiste.</p>
       </article>
       <article class="card">
         <span class="card-num">04</span>
-        <h3>Renda é Metade da História</h3>
-        <p>No CDB, seu dinheiro rende e continua só dinheiro. Aqui, além dos aluguéis reajustando em contrato, você fica com um patrimônio de uso misto em esquina comercial — sustentado por três motores reais: escassez da esquina, custo de construir de novo e renda reajustada. <em>Não é promessa e não entra no payback.</em></p>
+        <h3>A Escala do 2º Andar</h3>
+        <p>Subindo o segundo andar (12 kitnets a R$ 1.500 + salão de R$ 6.000), a renda bruta vai para R$ 24.000/mês e o líquido pré-IR para cerca de R$ 17.928/mês — diluindo o terreno e a fundação em 13 rendas.</p>
+      </article>
+      <article class="card">
+        <span class="card-num">05</span>
+        <h3>A Virada do Terreno Próprio</h3>
+        <p>Se o terreno de esquina já é seu, o desembolso cai de R$ 2.037.000 para R$ 1.637.000 (obra + muros + taxas). O retorno salta para 13,1% ao ano (~1,09%/mês pré-IR), passando o CDB líquido com folga.</p>
+      </article>
+      <article class="card">
+        <span class="card-num">06</span>
+        <h3>Patrimônio Fora da Conta</h3>
+        <p>No CDB, seu dinheiro rende e continua só dinheiro. Aqui ficam 13 aluguéis reajustando em contrato e uma esquina comercial escassa cujo custo de reposição sobe com o tempo. Não é promessa e não entra no payback.</p>
       </article>
     </div>
   </div>
 </section>
 
-<section class="block" id="simulador">
+<section class="block" id="calculadora">
   <div class="container">
-    <span class="sec-kicker">02 · PLANILHA &amp; SIMULADOR INTERATIVO COMPLETO</span>
-    <h2 class="sec-title">FAÇA A CONTA COM OS SEUS NÚMEROS (SEM MAQUIAGEM)</h2>
-    <p class="sec-sub">Escolha um dos 6 cenários do vídeo ou altere qualquer premissa abaixo: terreno próprio, preço do lote, número de kitnets, aluguel do salão, ocupação e a camada separada de valorização (que abre em 0%).</p>
+    <span class="sec-kicker">02 · A CONTA DO INVESTIDOR (NÚMEROS ABERTOS)</span>
+    <h2 class="sec-title">SIMULE SEUS NÚMEROS E COMPARE COM O CDB</h2>
+    <p class="sec-sub">Escolha um cenário pronto do vídeo ou deslize os controles abaixo. A valorização patrimonial abre separada em <strong>0,0%</strong> para você julgar primeiro apenas a renda.</p>
 
-    <div class="presets-bar" id="presetsBar">
-      <button class="preset-btn active" data-preset="principal">⭐ Vídeo: 12 Kitnets + R$ 400k (10,6%)</button>
-      <button class="preset-btn" data-preset="proprio">🏆 Terreno Já É Seu (13,1%)</button>
-      <button class="preset-btn" data-preset="umandar">⚠️ 1 Andar Só: 6 Kitnets (9,6%)</button>
-      <button class="preset-btn" data-preset="k14">📈 Escala: 14 Kitnets (10,8%)</button>
-      <button class="preset-btn" data-preset="k16">🧭 Teto Teórico: 16 Kitnets (10,9%)</button>
-      <button class="preset-btn" data-preset="t500">🔎 Terreno R$ 500k (10,1%)</button>
+    <div class="presets-row no-print" id="presetsRow">
+      <button class="preset-chip active" data-preset="principal">Vídeo: 12 Kitnets + R$ 400k</button>
+      <button class="preset-chip" data-preset="proprio">Terreno Já É Seu (13,1%)</button>
+      <button class="preset-chip" data-preset="umandar">1 Andar: 6 Kitnets (9,6%)</button>
+      <button class="preset-chip" data-preset="k14">14 Kitnets (10,8%)</button>
+      <button class="preset-chip" data-preset="k16">16 Kitnets · Teto Teórico</button>
+      <button class="preset-chip" data-preset="t500">Terreno a R$ 500 mil</button>
     </div>
 
-    <div class="sim-grid">
-      <!-- COLUNA ESQUERDA: INPUTS -->
-      <div class="sim-panel">
-        <div class="panel-title"><span>A · Investimento (Terreno + Obra em Alvenaria)</span></div>
-
-        <label class="toggle-own">
+    <div class="calc-shell">
+      <div>
+        <label class="own-toggle no-print">
           <div>
-            <span>Terreno já é meu?</span>
-            <small>Ative para zerar o preço do terreno e ver o retorno sobre a obra</small>
+            <strong>O terreno já é seu?</strong>
+            <span>Ative para zerar o preço do lote e medir o retorno sobre a obra</span>
           </div>
-          <input type="checkbox" id="terrenoProprio" />
+          <input type="checkbox" id="chkOwn" />
         </label>
 
-        <div class="fields-2">
-          <div class="field">
-            <label for="inTerreno">Preço do Terreno (R$)</label>
-            <input type="number" id="inTerreno" value="400000" step="10000" min="0" />
+        <div class="input-group">
+          <div class="input-header">
+            <label for="inTerreno">Preço do Terreno de Esquina (R$)</label>
+            <span class="input-val" id="outTerreno">R$ 400.000</span>
           </div>
-          <div class="field">
-            <label for="inRegistro">Compra / ITBI / Registro (R$)</label>
-            <input type="number" id="inRegistro" value="0" step="5000" min="0" />
-          </div>
-        </div>
-
-        <div class="fields-2">
-          <div class="field">
-            <label for="inQtdKit">Nº de Kitnets (unidades)</label>
-            <input type="number" id="inQtdKit" value="12" step="1" min="1" max="30" />
-          </div>
-          <div class="field">
-            <label for="inAreaKit">Área Total Kitnets + Circul. (m²)</label>
-            <input type="number" id="inAreaKit" value="380" step="10" min="30" />
+          <div class="input-row">
+            <input type="range" id="rgTerreno" min="0" max="800000" step="20000" value="400000" />
+            <input type="number" id="inTerreno" min="0" max="2000000" step="10000" value="400000" />
           </div>
         </div>
 
-        <div class="fields-2">
-          <div class="field">
-            <label for="inCustoKitM2">Custo Obra Kitnets (R$/m²)</label>
-            <input type="number" id="inCustoKitM2" value="3000" step="100" min="1000" />
+        <div class="input-group">
+          <div class="input-header">
+            <label for="inQtdKit">Número de Kitnets (unidades)</label>
+            <span class="input-val" id="outQtdKit">12 kitnets</span>
           </div>
-          <div class="field">
-            <label for="inAreaSalao">Área do Salão Comercial (m²)</label>
-            <input type="number" id="inAreaSalao" value="135" step="5" min="0" />
-          </div>
-        </div>
-
-        <div class="fields-2">
-          <div class="field">
-            <label for="inCustoSalaoM2">Custo Incremental Salão (R$/m²)</label>
-            <input type="number" id="inCustoSalaoM2" value="2200" step="100" min="1000" />
-          </div>
-          <div class="field">
-            <label for="inMuros">Muros, Calçamento e Detalhes (R$)</label>
-            <input type="number" id="inMuros" value="120000" step="10000" min="0" />
+          <div class="input-row">
+            <input type="range" id="rgQtdKit" min="4" max="16" step="2" value="12" />
+            <input type="number" id="inQtdKit" min="1" max="30" step="1" value="12" />
           </div>
         </div>
 
-        <div class="fields-2">
-          <div class="field">
-            <label for="inTaxas">Projeto, Taxas, Ligações e Cont. (R$)</label>
-            <input type="number" id="inTaxas" value="80000" step="5000" min="0" />
+        <div class="input-group">
+          <div class="input-header">
+            <label for="inAlugSalao">Aluguel do Salão Comercial (R$/mês)</label>
+            <span class="input-val" id="outAlugSalao">R$ 6.000</span>
           </div>
-          <div class="field">
-            <label for="inCdb">CDB Líquido Referência (% a.a.)</label>
-            <input type="number" id="inCdb" value="11.3" step="0.1" min="0" max="30" />
-          </div>
-        </div>
-
-        <div class="divider"></div>
-        <div class="panel-title"><span>B · Aluguéis, Ocupação e Despesas</span></div>
-
-        <div class="fields-2">
-          <div class="field">
-            <label for="inAlugKit">Aluguel por Kitnet (R$/mês)</label>
-            <input type="number" id="inAlugKit" value="1500" step="50" min="0" />
-          </div>
-          <div class="field">
-            <label for="inAlugSalao">Aluguel do Salão (R$/mês)</label>
-            <input type="number" id="inAlugSalao" value="6000" step="250" min="0" />
+          <div class="input-row">
+            <input type="range" id="rgAlugSalao" min="2500" max="10000" step="250" value="6000" />
+            <input type="number" id="inAlugSalao" min="0" max="25000" step="250" value="6000" />
           </div>
         </div>
 
-        <div class="fields-2">
-          <div class="field">
-            <label for="inOcupKit">Ocupação Kitnets (%)</label>
-            <input type="number" id="inOcupKit" value="90" step="1" min="0" max="100" />
+        <div class="input-group" style="margin-bottom: 12px;">
+          <div class="input-header">
+            <label for="inVal">Valorização Anual — Camada 2 (abre em 0%)</label>
+            <span class="input-val" id="outVal" style="color: #6EE7B7;">0,0% a.a.</span>
           </div>
-          <div class="field">
-            <label for="inDespKit">Despesas Kitnets (%)</label>
-            <input type="number" id="inDespKit" value="20" step="1" min="0" max="60" />
+          <div class="input-row">
+            <input type="range" id="rgVal" min="0" max="8" step="0.5" value="0" />
+            <input type="number" id="inVal" min="0" max="15" step="0.5" value="0" />
           </div>
+          <span class="field-hint">Separada da renda e nunca somada no payback. Você testa sua própria hipótese, sem promessa.</span>
         </div>
 
-        <div class="fields-2">
-          <div class="field">
-            <label for="inOcupSalao">Ocupação Salão (%)</label>
-            <input type="number" id="inOcupSalao" value="92" step="1" min="0" max="100" />
+        <details class="adv-panel no-print">
+          <summary>Ajustar premissas avançadas (obra/m², kitnet, ocupação, ITBI e CDB)</summary>
+          <div class="adv-grid">
+            <div class="adv-field">
+              <label for="inAlugKit">Aluguel por Kitnet (R$/mês)</label>
+              <input type="number" id="inAlugKit" value="1500" step="50" min="0" />
+            </div>
+            <div class="adv-field">
+              <label for="inCdb">CDB Líquido Referência (% a.a.)</label>
+              <input type="number" id="inCdb" value="11.3" step="0.1" min="0" max="30" />
+            </div>
+            <div class="adv-field">
+              <label for="inAreaKit">Área Total Kitnets (m²)</label>
+              <input type="number" id="inAreaKit" value="380" step="10" min="30" />
+            </div>
+            <div class="adv-field">
+              <label for="inCustoKitM2">Custo Obra Kitnets (R$/m²)</label>
+              <input type="number" id="inCustoKitM2" value="3000" step="100" min="1000" />
+            </div>
+            <div class="adv-field">
+              <label for="inAreaSalao">Área do Salão (m²)</label>
+              <input type="number" id="inAreaSalao" value="135" step="5" min="0" />
+            </div>
+            <div class="adv-field">
+              <label for="inCustoSalaoM2">Custo Incremental Salão (R$/m²)</label>
+              <input type="number" id="inCustoSalaoM2" value="2200" step="100" min="1000" />
+            </div>
+            <div class="adv-field">
+              <label for="inMuros">Muros, Calçamento e Detalhes (R$)</label>
+              <input type="number" id="inMuros" value="120000" step="10000" min="0" />
+            </div>
+            <div class="adv-field">
+              <label for="inTaxas">Projeto, Taxas e Ligações (R$)</label>
+              <input type="number" id="inTaxas" value="80000" step="5000" min="0" />
+            </div>
+            <div class="adv-field">
+              <label for="inRegistro">Compra / ITBI / Registro (R$)</label>
+              <input type="number" id="inRegistro" value="0" step="5000" min="0" />
+            </div>
+            <div class="adv-field">
+              <label for="inOcupKit">Ocupação / Desp. Kitnets (%)</label>
+              <div style="display:flex; gap:6px;">
+                <input type="number" id="inOcupKit" value="90" step="1" min="0" max="100" title="Ocupação Kitnets %" />
+                <input type="number" id="inDespKit" value="20" step="1" min="0" max="60" title="Despesas Kitnets %" />
+              </div>
+            </div>
+            <div class="adv-field">
+              <label for="inOcupSalao">Ocupação / Desp. Salão (%)</label>
+              <div style="display:flex; gap:6px;">
+                <input type="number" id="inOcupSalao" value="92" step="1" min="0" max="100" title="Ocupação Salão %" />
+                <input type="number" id="inDespSalao" value="10" step="1" min="0" max="60" title="Despesas Salão %" />
+              </div>
+            </div>
           </div>
-          <div class="field">
-            <label for="inDespSalao">Despesas Salão (%)</label>
-            <input type="number" id="inDespSalao" value="10" step="1" min="0" max="60" />
-          </div>
-        </div>
+        </details>
 
-        <!-- CAMADA SEPARADA DE VALORIZAÇÃO (ABRE EM 0%) -->
-        <div class="val-box">
-          <div class="val-head">
-            <span class="val-tag">C · VALORIZAÇÃO PATRIMONIAL (SEPARADA · ABRE EM 0%)</span>
-            <span class="val-num" id="outValPct">0,0% a.a.</span>
-          </div>
-          <input type="range" id="inValPct" min="0" max="10" step="0.5" value="0" />
-          <p class="val-note">
-            <strong>Não entra no payback e não é promessa.</strong> Abre em 0% para você julgar primeiro só a renda. Arraste apenas se quiser testar a sua hipótese de valorização anual do patrimônio.
+        <div class="bar-wrap">
+          <div class="bar-label"><span>Este Projeto · Só Renda (Pré-IR)</span><span id="barImovelTxt" style="color:var(--accent);">10,6% a.a.</span></div>
+          <div class="bar-track"><div class="bar-fill-gold" id="barImovel" style="width: 72%;"></div></div>
+
+          <div class="bar-label"><span>CDB 100% CDI · Líquido de IR</span><span id="barCdbTxt">11,3% a.a.</span></div>
+          <div class="bar-track"><div class="bar-fill-muted" id="barCdb" style="width: 77%;"></div></div>
+        </div>
+      </div>
+
+      <div class="calc-results">
+        <div class="res-box">
+          <span class="res-tag" id="resTagInvest">A) INVESTIMENTO &amp; RENDA MENSAL (13 RENDAS)</span>
+          <div class="res-big" id="resInvest">R$ 2.037.000</div>
+          <p class="res-detail" id="resRendaDetalhe">
+            Renda bruta de <strong>R$ 24.000/mês</strong> (12 × R$ 1.500 + salão R$ 6.000) e líquido estimado pré-IR de <strong>R$ 17.928/mês</strong> (R$ 215.136/ano).
           </p>
         </div>
-      </div>
 
-      <!-- COLUNA DIREITA: RESULTADOS EM TEMPO REAL -->
-      <div class="results-stack">
-        <div class="sim-panel">
-          <div class="panel-title"><span>Resultado Real da Sua Conta</span><span id="outTotalRendas" style="color:#FFF;">13 RENDAS</span></div>
+        <div class="res-box winner" id="resYieldBox">
+          <span class="res-tag" id="resTagYield">B) RENDIMENTO SÓ DE RENDA &amp; PAYBACK</span>
+          <div class="res-big" id="resYield">10,6% ao ano · 9,5 anos</div>
+          <p class="res-detail" id="resVeredito">
+            Na renda sozinha pré-IR, fica 0,7% abaixo do CDB líquido de 1 ano — mas entrega um imóvel comercial + residencial de 13 rendas. Com terreno próprio, salta para 13,1% e passa o CDB.
+          </p>
+        </div>
 
-          <div class="kpi-grid-2">
-            <div class="kpi-box">
-              <span class="kpi-label">Investimento Total</span>
-              <div class="kpi-val" id="outInvest">R$ 2.037.000</div>
-              <span class="kpi-sub" id="outInvestSub">Cerca de R$ 95 mil/kitnet (obra)</span>
-            </div>
-            <div class="kpi-box">
-              <span class="kpi-label">Renda Bruta Mensal</span>
-              <div class="kpi-val" id="outBruto">R$ 24.000/mês</div>
-              <span class="kpi-sub" id="outBrutoSub">12 × R$ 1.500 + Salão R$ 6.000</span>
-            </div>
-            <div class="kpi-box emerald">
-              <span class="kpi-label">Líquido Antes do IR</span>
-              <div class="kpi-val" id="outLiqMes">R$ 17.928/mês</div>
-              <span class="kpi-sub" id="outLiqAno">R$ 215.136/ano (Kit R$ 12.960 + Salão R$ 4.968)</span>
-            </div>
-            <div class="kpi-box highlight">
-              <span class="kpi-label">Rendimento Só de Renda</span>
-              <div class="kpi-val" id="outYield">10,6% ao ano</div>
-              <span class="kpi-sub" id="outPayback">Payback sem valorização: 9,5 anos</span>
-            </div>
-          </div>
-
-          <div class="divider"></div>
-
-          <!-- COMPARATIVO CDB -->
-          <div class="cdb-card">
-            <div class="panel-title" style="margin-bottom:10px;"><span>Comparação Sem Maquiagem vs. CDB</span></div>
-            <div class="bar-row">
-              <div class="bar-meta">
-                <span>Este Projeto (Só Renda · Antes do IR)</span>
-                <span id="barImovelTxt" style="color:var(--accent);">10,6% a.a. (0,88%/mês)</span>
-              </div>
-              <div class="bar-track"><div class="bar-fill-imovel" id="barImovel" style="width: 72%;"></div></div>
-            </div>
-            <div class="bar-row" style="margin-bottom:0;">
-              <div class="bar-meta">
-                <span>CDB 100% CDI (Líquido de IR · Ref.)</span>
-                <span id="barCdbTxt" style="color:#CBD5E1;">11,3% a.a.</span>
-              </div>
-              <div class="bar-track"><div class="bar-fill-cdb" id="barCdb" style="width: 76%;"></div></div>
-            </div>
-            <div class="verdict-pill" id="outVerdict">
-              Na renda sozinha pré-IR, fica próximo do CDB líquido — mas você acumula um imóvel comercial + residencial de 13 rendas.
-            </div>
-          </div>
-
-          <!-- RESULTADO SEPARADO DA VALORIZAÇÃO -->
-          <div class="val-result-card" id="outValCard" style="margin-top:12px;">
-            <strong>Camada 2 — Valorização (em 0,0% a.a.):</strong> considerando apenas a renda pura de <strong>10,6% ao ano</strong>. O payback permanece em <strong>9,5 anos</strong>.
-          </div>
-
-          <div style="display:flex; flex-direction:column; gap:10px; margin-top:14px;">
-            <a class="btn-primary" id="btnSimWa" style="width:100%;" href="https://wa.me/5511981749220" target="_blank" rel="noopener">
-              Enviar minha conta no WhatsApp para análise →
-            </a>
-            <button class="btn-ghost" type="button" style="width:100%;" onclick="copyMySummary()">
-              📋 Copiar resumo da minha conta para debater <span class="toast" id="toastCopy1">Copiado!</span>
-            </button>
-          </div>
+        <div class="res-box">
+          <span class="res-tag">C) CAMADA 2 — PATRIMÔNIO &amp; PRÓXIMO PASSO</span>
+          <p class="res-detail" id="resValTexto">
+            Valorização em <strong>0,0% a.a.</strong> — conta 100% focada em renda pura. Se quiser testar uma hipótese (ex.: 3% a.a.), deslize o controle ao lado sem alterar o payback.
+          </p>
+          <a class="btn-primary no-print" id="btnSimWa" style="width: 100%; margin-top: 14px; font-size: 0.86rem; padding: 11px 16px;" href="https://wa.me/5511981749220" target="_blank" rel="noopener">Enviar minha simulação no WhatsApp →</a>
         </div>
       </div>
+    </div>
+
+    <div class="calc-disclaimer">
+      <strong>Aviso Educativo:</strong> Exemplo de planejamento em alvenaria convencional, não orçamento fechado nem promessa de retorno. Rendimentos do imóvel são anteriores ao Imposto de Renda; o CDB de referência (11,3% a.a. em 1 ano / ~11,8% acima de 2 anos) é líquido de IR regressivo e depende da taxa de juros vigente.
     </div>
   </div>
 </section>
 
 <section class="block alt" id="comparativo">
   <div class="container">
-    <span class="sec-kicker">03 · ESCALA &amp; CDB SEM MAQUIAGEM</span>
-    <h2 class="sec-title">TODOS OS CENÁRIOS NA MESA (NÚMEROS ABERTOS)</h2>
-    <p class="sec-sub">Veja por que a escala do 2º andar muda o retorno — e onde o CDB ganha em liquidez enquanto o imóvel ganha em patrimônio e reajuste.</p>
+    <span class="sec-kicker">03 · COMPARATIVO SEM MAQUIAGEM</span>
+    <h2 class="sec-title">ESCALA DE UNIDADES &amp; CDB NA MESMA MESA</h2>
+    <p class="sec-sub">Veja com transparência onde 1 andar perde, onde 2 andares equilibram com patrimônio e onde o terreno próprio vira o jogo.</p>
 
     <div class="table-wrap">
       <table class="comp-table">
@@ -720,7 +583,7 @@
             <th>Investimento</th>
             <th>Bruto/mês</th>
             <th>Líquido pré-IR</th>
-            <th>Rendimento</th>
+            <th class="col-win">Rendimento</th>
             <th>Payback</th>
           </tr>
         </thead>
@@ -730,15 +593,15 @@
             <td>R$ 1.427.000</td>
             <td>R$ 15.000</td>
             <td>R$ 11.448/mês</td>
-            <td>9,6% a.a.</td>
+            <td class="col-win">9,6% ao ano</td>
             <td>10,4 anos</td>
           </tr>
-          <tr class="row-main">
-            <td>⭐ 12 kitnets (2 andares) + salão 135 m² (Vídeo)</td>
+          <tr class="hl-gold">
+            <td>12 kitnets (2 andares) + salão 135 m² (Vídeo)</td>
             <td>R$ 2.037.000</td>
             <td>R$ 24.000</td>
             <td>R$ 17.928/mês</td>
-            <td>10,6% a.a.</td>
+            <td class="col-win">10,6% ao ano</td>
             <td>9,5 anos</td>
           </tr>
           <tr>
@@ -746,7 +609,7 @@
             <td>R$ 2.233.000</td>
             <td>R$ 27.000</td>
             <td>R$ 20.088/mês</td>
-            <td>10,8% a.a.</td>
+            <td class="col-win">10,8% ao ano</td>
             <td>9,3 anos</td>
           </tr>
           <tr>
@@ -754,15 +617,15 @@
             <td>R$ 2.440.000</td>
             <td>R$ 30.000</td>
             <td>R$ 22.248/mês</td>
-            <td>10,9% a.a.</td>
+            <td class="col-win">10,9% ao ano</td>
             <td>9,1 anos</td>
           </tr>
-          <tr class="row-win">
-            <td>🏆 12 kitnets + salão (Terreno já é seu)</td>
+          <tr class="hl-green">
+            <td>12 kitnets + salão (Terreno já é seu)</td>
             <td>R$ 1.637.000</td>
             <td>R$ 24.000</td>
             <td>R$ 17.928/mês</td>
-            <td>13,1% a.a.</td>
+            <td class="col-win">13,1% ao ano</td>
             <td>7,6 anos</td>
           </tr>
           <tr>
@@ -770,53 +633,53 @@
             <td>R$ 2.137.000</td>
             <td>R$ 24.000</td>
             <td>R$ 17.928/mês</td>
-            <td>10,1% a.a.</td>
+            <td class="col-win">10,1% ao ano</td>
             <td>9,9 anos</td>
           </tr>
         </tbody>
       </table>
     </div>
 
-    <div class="table-wrap" style="margin-bottom:0;">
+    <div class="table-wrap" style="margin-bottom: 0;">
       <table class="comp-table">
         <thead>
           <tr>
-            <th>Critério de Decisão</th>
+            <th>Critério</th>
             <th>CDB 100% do CDI</th>
-            <th>12 Kitnets + Salão (Terreno R$ 400k)</th>
-            <th>12 Kitnets + Salão (Terreno Próprio)</th>
+            <th>12 Kitnets + Salão (R$ 400k)</th>
+            <th class="col-win">12 Kitnets + Salão (Terreno Próprio)</th>
           </tr>
         </thead>
         <tbody>
           <tr>
             <td>Rendimento de renda</td>
-            <td>11,3% a.a. líquido (1 ano) / ~11,8% (2+ anos)</td>
+            <td>11,3% a.a. líquido (1 ano)</td>
             <td>10,6% a.a. antes do IR</td>
-            <td style="color:#6EE7B7; font-weight:700;">13,1% a.a. antes do IR</td>
+            <td class="col-win">13,1% a.a. antes do IR</td>
           </tr>
           <tr>
             <td>Liquidez</td>
             <td>Alta (resgate rápido)</td>
             <td>Baixa (imóvel físico)</td>
-            <td>Baixa (imóvel físico)</td>
+            <td class="col-win">Baixa (foco em renda + patrimônio)</td>
           </tr>
           <tr>
-            <td>Patrimônio no final</td>
-            <td>Continua sendo apenas o dinheiro aplicado</td>
-            <td>Imóvel de uso misto com 13 rendas</td>
-            <td>Imóvel de uso misto com 13 rendas</td>
+            <td>Patrimônio no fim</td>
+            <td>Continua sendo só dinheiro</td>
+            <td>Imóvel de uso misto (13 rendas)</td>
+            <td class="col-win">Imóvel de uso misto (13 rendas)</td>
           </tr>
           <tr>
-            <td>Reajuste / Proteção</td>
-            <td>Segue a taxa de juros (se cair, cai junto)</td>
+            <td>Reajuste</td>
+            <td>Segue a taxa de juros</td>
             <td>Aluguéis reajustam em contrato</td>
-            <td>Aluguéis reajustam em contrato</td>
+            <td class="col-win">Aluguéis reajustam em contrato</td>
           </tr>
           <tr>
             <td>Risco principal</td>
-            <td>Queda da Selic / inflação real</td>
-            <td>Vacância, obra e viabilidade do lote</td>
-            <td>Vacância, obra e viabilidade do lote</td>
+            <td>Queda da taxa de juros</td>
+            <td>Vacância, obra e viabilidade</td>
+            <td class="col-win">Vacância, obra e viabilidade</td>
           </tr>
         </tbody>
       </table>
@@ -824,64 +687,56 @@
   </div>
 </section>
 
-<!-- SEÇÃO 04 · GANCHO VIRAL DE DEBATE: ESQUECI DE ALGO NA CONTA? -->
 <section class="block" id="debate">
   <div class="container">
-    <span class="sec-kicker">04 · MESA ABERTA — DEBATE REAL DE INVESTIDORES</span>
+    <span class="sec-kicker">04 · MESA ABERTA PARA INVESTIDORES</span>
     <h2 class="sec-title">ESQUECI DE ALGO NA CONTA? ALGO NÃO FAZ SENTIDO?</h2>
-    <p class="sec-sub">Essa conta foi feita para ser testada e criticada. Clique no ponto que você acha que pode quebrar o projeto, veja a resposta sem maquiagem — e se discordar ou lembrar de algo que ficou fora, <strong>comenta lá no post e compartilha com quem constrói ou investe com você!</strong></p>
+    <p class="sec-sub">Essa conta foi feita para ser testada e criticada. Clique no ponto que mais te gerou dúvida, veja a resposta direta — e se achou algum furo, <strong>comenta no vídeo e compartilha com quem investe ou constrói com você</strong>.</p>
 
-    <div class="debate-shell">
-      <div class="objections-grid" id="objectionsGrid">
-        <button class="obj-btn active" data-obj="cdb" onclick="selectObj('cdb')">
-          <span class="obj-q">💸 "Com R$ 2 milhões eu deixo no CDB a 1% ao mês sem dor de cabeça!"</span>
-          <span class="obj-hint">Clique para ver a resposta honesta →</span>
+    <div class="debate-card">
+      <div class="obj-grid">
+        <button class="obj-chip active" data-obj="cdb" onclick="selectObj('cdb')">
+          <strong>"Com esse dinheiro eu deixo no CDB a 1% ao mês sem dor de cabeça."</strong>
+          <span>Ver resposta honesta →</span>
         </button>
-        <button class="obj-btn" data-obj="muro" onclick="selectObj('muro')">
-          <span class="obj-q">🧱 "R$ 120 mil de muro e calçamento é pouco pra declive!"</span>
-          <span class="obj-hint">Clique para ver a resposta + testar no simulador →</span>
+        <button class="obj-chip" data-obj="muro" onclick="selectObj('muro')">
+          <strong>"R$ 120 mil de muro e calçamento é pouco para terreno em declive."</strong>
+          <span>Ver resposta honesta →</span>
         </button>
-        <button class="obj-btn" data-obj="salao" onclick="selectObj('salao')">
-          <span class="obj-q">🏪 "Salão de 135 m² aluga por R$ 6.000 mesmo em Atibaia?"</span>
-          <span class="obj-hint">Clique para ver a referência real →</span>
+        <button class="obj-chip" data-obj="salao" onclick="selectObj('salao')">
+          <strong>"Salão de 135 m² aluga por R$ 6.000 mesmo em Atibaia?"</strong>
+          <span>Ver resposta honesta →</span>
         </button>
-        <button class="obj-btn" data-obj="vaga" onclick="selectObj('vaga')">
-          <span class="obj-q">🚗 "A prefeitura não aprova 12 ou 16 kitnets por causa de vaga e recuo!"</span>
-          <span class="obj-hint">Clique para ver o que trava ou libera →</span>
+        <button class="obj-chip" data-obj="vaga" onclick="selectObj('vaga')">
+          <strong>"A prefeitura não aprova 12 ou 16 kitnets por causa de vaga e recuo."</strong>
+          <span>Ver resposta honesta →</span>
         </button>
-        <button class="obj-btn" data-obj="ir" onclick="selectObj('ir')">
-          <span class="obj-q">🧾 "Esqueceu Imposto de Renda, ITBI, escritura e mobília na conta!"</span>
-          <span class="obj-hint">Clique para ver onde isso entra →</span>
+        <button class="obj-chip" data-obj="ir" onclick="selectObj('ir')">
+          <strong>"Esqueceu Imposto de Renda, ITBI, escritura e mobília na conta!"</strong>
+          <span>Ver resposta honesta →</span>
         </button>
-        <button class="obj-btn" data-obj="val" onclick="selectObj('val')">
-          <span class="obj-q">📈 "Você está empurrando valorização pra conta fechar?"</span>
-          <span class="obj-hint">Clique para ver por que ela abre em 0% →</span>
+        <button class="obj-chip" data-obj="val" onclick="selectObj('val')">
+          <strong>"Você está contando com valorização garantida pra conta fechar?"</strong>
+          <span>Ver resposta honesta →</span>
         </button>
       </div>
 
-      <div class="obj-answer-box" id="objAnswerBox">
-        <h4 id="objAnswerTitle">Resposta direta: CDB vs. 13 Aluguéis</h4>
-        <p id="objAnswerText">
-          Com o terreno considerado a R$ 400 mil, na renda sozinha você está quase certo hoje: 10,6% antes do IR contra CDB líquido de 11,3% ao ano — e a conta aqui admite isso sem esconder. O jogo vira quando o terreno já é seu (13,1% ao ano) ou quando você considera que no CDB seu capital continua só dinheiro se a Selic cair, enquanto aqui ficam 13 aluguéis reajustando e um prédio comercial em esquina.
+      <div class="obj-response">
+        <h3 id="objTitle">CDB vs. 13 Aluguéis: onde cada um ganha</h3>
+        <p id="objText">
+          Com o terreno considerado a R$ 400 mil, na renda sozinha você está perto de certo hoje: 10,6% antes do IR contra CDB líquido de 11,3% ao ano, e foi exatamente isso que a conta mostrou sem maquiagem. O jogo vira com o terreno que já é seu (13,1% ao ano) — e com o fato de que no imóvel ficam 13 rendas reajustando em contrato mais o patrimônio em rua comercial.
         </p>
-        <div class="obj-mini-actions">
-          <a class="btn-primary" style="padding:10px 16px; font-size:0.84rem;" href="https://www.instagram.com/luis.claudio.atibaia/" target="_blank" rel="noopener">💬 Ir comentar minha opinião no Instagram</a>
-          <button class="btn-ghost" type="button" style="padding:10px 16px; font-size:0.84rem;" onclick="copyDebateComment()">📋 Copiar minha crítica para comentar <span class="toast" id="toastDebate">Copiado!</span></button>
+        <div style="display:flex; flex-wrap:wrap; gap:10px;" class="no-print">
+          <a class="btn-primary" style="padding:10px 16px; font-size:0.84rem;" href="https://www.instagram.com/luis.claudio.atibaia/" target="_blank" rel="noopener">Comentar no Instagram</a>
+          <button class="btn-ghost" type="button" style="padding:10px 16px; font-size:0.84rem;" onclick="copyDebate()">Copiar ponto para comentar <span class="toast" id="toastDebate">Copiado!</span></button>
         </div>
       </div>
 
-      <div class="share-challenge">
-        <div>
-          <h3>Achou furo na conta ou lembrou de um custo que eu esqueci?</h3>
-          <p>Manda esse simulador para o seu sócio, cônjuge, arquiteto ou construtor fazer o teste — e comenta no vídeo o que você mudaria nessa conta (ou o bairro e a metragem do seu terreno!).</p>
-        </div>
-        <div class="share-btns">
-          <a class="btn-primary" id="btnShareWa" href="https://api.whatsapp.com/send?text=Olha%20essa%20conta%20de%2013%20alugu%C3%A9is%20em%201%20terreno%20em%20declive%20em%20Atibaia%20%28Sal%C3%A3o%20R%24%206%20mil%20%2B%2012%20kitnets%29.%20Voc%C3%AA%20acha%20que%20fecha%20ou%20esqueceram%20algo%20na%20conta%3F%20Testa%20aqui%3A%20https%3A%2F%2Fluislcsr-oss.github.io%2Fterrenodeclive%2Fkitnet%2F" target="_blank" rel="noopener">
-            📲 Compartilhar no WhatsApp
-          </a>
-          <button class="btn-ghost" type="button" onclick="copyPageLink()">
-            🔗 Copiar link da revista <span class="toast" id="toastLink">Link copiado!</span>
-          </button>
+      <div class="debate-footer no-print">
+        <p><strong>Faltou algum custo ou quer ouvir uma segunda opinião?</strong> Envie esse simulador para o seu sócio, cônjuge ou construtor testar e diga nos comentários o que você mudaria nessa conta.</p>
+        <div style="display:flex; flex-wrap:wrap; gap:10px;">
+          <a class="btn-primary" style="padding:11px 18px; font-size:0.86rem;" href="https://api.whatsapp.com/send?text=Olha%20essa%20conta%20de%2013%20alugu%C3%A9is%20em%201%20terreno%20em%20declive%20em%20Atibaia%20%28Sal%C3%A3o%20R%24%206%20mil%20%2B%2012%20kitnets%29.%20Voc%C3%AA%20acha%20que%20fecha%20ou%20esqueceram%20algo%20na%20conta%3F%20Testa%20aqui%3A%20https%3A%2F%2Fluislcsr-oss.github.io%2Fterrenodeclive%2Fkitnet%2F" target="_blank" rel="noopener">Compartilhar no WhatsApp</a>
+          <button class="btn-ghost" type="button" style="padding:11px 16px; font-size:0.86rem;" onclick="copySummary()">Copiar minha simulação <span class="toast" id="toastSum">Copiado!</span></button>
         </div>
       </div>
     </div>
@@ -890,9 +745,9 @@
 
 <section class="block alt" id="checklist">
   <div class="container">
-    <span class="sec-kicker">05 · CHECKLIST ANTES DE COMPRAR OU CONSTRUIR</span>
-    <h2 class="sec-title">6 VERIFICAÇÕES QUE CONFIRMAM OU MATAM O PROJETO</h2>
-    <p class="sec-sub">Tem esquina que não aceita uso misto ou não comporta 12 unidades. Marque os itens que você já validou antes de colocar um real na obra.</p>
+    <span class="sec-kicker">05 · CHECKLIST INTERATIVO ANTES DA OBRA</span>
+    <h2 class="sec-title">6 PONTOS QUE CONFIRMAM OU MATAM O PROJETO</h2>
+    <p class="sec-sub">Tem esquina que não aceita uso misto ou não comporta 12 unidades. Marque os itens que você já validou antes de comprar o lote ou iniciar a obra.</p>
 
     <div class="progress-card">
       <div class="progress-top">
@@ -907,42 +762,42 @@
         <input type="checkbox" class="chk-box" data-key="kit_uso_misto" />
         <span>
           <span class="check-title">1. Uso Misto e 2 Andares Permitidos na Rua</span>
-          <span class="check-desc">Confirme na Prefeitura de Atibaia (consulta de viabilidade / uso do solo) se aquele endereço específico aceita salão comercial embaixo + moradia em dois andares.</span>
+          <span class="check-desc">Confirme na Prefeitura de Atibaia (consulta de viabilidade e uso do solo) se aquele endereço aceita salão comercial embaixo + dois andares de moradia.</span>
         </span>
       </label>
       <label class="check-item">
         <input type="checkbox" class="chk-box" data-key="kit_recuos" />
         <span>
           <span class="check-title">2. Dois Recuos da Esquina</span>
-          <span class="check-desc">Lote de esquina tem frente para duas ruas e consome recuo dos dois lados — valide a largura útil que sobra para o salão e as kitnets.</span>
+          <span class="check-desc">Esquina tem frente para duas ruas e consome recuo dos dois lados — valide quanto sobra de largura útil para o salão e as kitnets.</span>
         </span>
       </label>
       <label class="check-item">
         <input type="checkbox" class="chk-box" data-key="kit_vagas" />
         <span>
           <span class="check-title">3. Exigência de Vagas (o item que mais corta unidades)</span>
-          <span class="check-desc">Confira quantas vagas o salão + 12 kitnets exigem naquele bairro. É isso que define se cabem 12 ou se o projeto precisa ser ajustado.</span>
+          <span class="check-desc">Verifique quantas vagas o salão + 12 kitnets exigem no lote. É isso que define se cabem 12 unidades ou se o programa precisa ser ajustado.</span>
         </span>
       </label>
       <label class="check-item">
         <input type="checkbox" class="chk-box" data-key="kit_contencao" />
         <span>
-          <span class="check-title">4. Sondagem do Solo e Orçamento Real de Contenção</span>
-          <span class="check-desc">Os R$ 120 mil de muros/calçamento são piso de planejamento. Em declive acentuado, contenção e drenagem precisam de sondagem e projeto estrutural antes de fechar a conta.</span>
+          <span class="check-title">4. Sondagem e Orçamento Real de Contenção</span>
+          <span class="check-desc">R$ 120 mil de muros e calçamento são piso de planejamento. Em declive acentuado, contenção e drenagem pedem sondagem e projeto antes de fechar o orçamento.</span>
         </span>
       </label>
       <label class="check-item">
         <input type="checkbox" class="chk-box" data-key="kit_medicao" />
         <span>
           <span class="check-title">5. Entradas Independentes e Medição Separada</span>
-          <span class="check-desc">Planeje desde o início relógios individuais de água e energia e acessos independentes entre o salão comercial e os dois andares residenciais.</span>
+          <span class="check-desc">Preveja desde o projeto os relógios individuais de água e energia e acessos independentes entre o salão comercial e os dois andares de kitnets.</span>
         </span>
       </label>
       <label class="check-item">
         <input type="checkbox" class="chk-box" data-key="kit_construtor" />
         <span>
-          <span class="check-title">6. Confirmação do Custo/m² com Construtor Local</span>
-          <span class="check-desc">Valide com orçamento real se o custo de R$ 3.000/m² nas kitnets e R$ 2.200/m² incremental no salão fecha para o seu padrão de acabamento.</span>
+          <span class="check-title">6. Validação do Custo/m² com Construtor Local</span>
+          <span class="check-desc">Confirme com orçamento local se R$ 3.000/m² nas kitnets e R$ 2.200/m² incremental no salão batem com o padrão de acabamento planejado.</span>
         </span>
       </label>
     </div>
@@ -952,15 +807,15 @@
 <section class="block">
   <div class="container">
     <div class="cta-box">
-      <span class="badge">AVALIAÇÃO DE TERRENO &amp; VIABILIDADE · ATIBAIA</span>
-      <h2>TEM UM TERRENO PARADO OU QUER <span>ENCONTRAR O LOTE CERTO</span>?</h2>
+      <span class="badge">ANÁLISE DE TERRENO &amp; VIABILIDADE EM ATIBAIA</span>
+      <h2>TEM TERRENO PARADO OU QUER <span>ENCONTRAR A ESQUINA CERTA</span>?</h2>
       <p>
-        Me mande no WhatsApp o bairro, a metragem (frente × fundo) e se o terreno é de esquina ou em declive — fazemos juntos a primeira leitura realista para ver se a conta do salão com dois andares de kitnets fecha de verdade.
+        Me chame no WhatsApp com o bairro, a metragem e se o lote é de esquina ou em declive. Fazemos a primeira leitura realista para saber se a conta dos 13 aluguéis faz sentido naquele endereço.
       </p>
       <div class="cta-buttons">
-        <a class="btn-primary" href="https://wa.me/5511981749220?text=Ol%C3%A1%20Luis%20Claudio%21%20Vi%20a%20Revista%20Interativa%20dos%2013%20Alugu%C3%A9is%20%28Sal%C3%A3o%20%2B%2012%20Kitnets%29%20e%20quero%20avaliar%20um%20terreno%20em%20Atibaia." target="_blank" rel="noopener">Chamar no WhatsApp · (11) 98174-9220</a>
-        <a class="btn-ghost" href="https://www.instagram.com/luis.claudio.atibaia/" target="_blank" rel="noopener">Comentar no Instagram @luis.claudio.atibaia</a>
-        <a class="btn-ghost" href="../declive/index.html">Ver também: Guia de Terreno em Declive →</a>
+        <a class="btn-primary" href="https://wa.me/5511981749220?text=Ol%C3%A1%20Luis%20Claudio%21%20Vi%20o%20Guia%20Interativo%20dos%2013%20Alugu%C3%A9is%20%28Sal%C3%A3o%20%2B%2012%20Kitnets%29%20e%20quero%20avaliar%20um%20terreno%20em%20Atibaia." target="_blank" rel="noopener">Chamar no WhatsApp · (11) 98174-9220</a>
+        <a class="btn-ghost" href="https://www.instagram.com/luis.claudio.atibaia/" target="_blank" rel="noopener">Instagram @luis.claudio.atibaia</a>
+        <a class="btn-ghost no-print" href="../declive/index.html">Ver Guia: Terreno em Declive →</a>
       </div>
     </div>
   </div>
@@ -971,38 +826,13 @@
     <div class="footer-id">LUIS CLAUDIO RODRIGUES</div>
     <div class="footer-creci">CORRETOR DE IMÓVEIS · CRECI-SP 338428-F · ATIBAIA/SP</div>
     <p class="footer-legal">
-      Aviso Educativo: Este material é um exemplo ilustrativo de planejamento financeiro e imobiliário, não constituindo orçamento de obra, proposta comercial de empreendimento específico nem promessa de rentabilidade ou valorização futura. Os rendimentos exibidos para o imóvel são anteriores ao Imposto de Renda. A viabilidade construtiva (uso misto, número de pavimentos, recuos, taxa de ocupação e vagas) depende sempre da análise do endereço específico junto à Prefeitura Municipal e de projetos assinados por engenheiro e arquiteto habilitados.
+      Aviso Educativo: Este guia interativo é um exemplo ilustrativo de planejamento financeiro e imobiliário, não constituindo orçamento de obra, oferta de empreendimento específico nem promessa de rentabilidade ou valorização futura. Os rendimentos exibidos para o imóvel são anteriores ao Imposto de Renda. A viabilidade construtiva (uso misto, número de pavimentos, recuos, taxa de ocupação e vagas) depende sempre da análise do endereço específico junto à Prefeitura e de projetos assinados por profissionais habilitados (CREA/CAU).
     </p>
-    <a class="hub-back" href="../index.html">← Ver todos os Guias Interativos de LUIS CLAUDIO RODRIGUES</a>
+    <a class="hub-back no-print" href="../index.html">← Ver todos os Guias Interativos de LUIS CLAUDIO RODRIGUES</a>
   </div>
 </footer>
 
 <script>
-  // 1. MAQUETE INTERATIVA NO HERO
-  const layerTexts = {
-    todos: "<strong>Visão completa (13 rendas):</strong> esquina em declive de 12 m × 30 m (360 m²). Rua principal embaixo para o salão comercial e rua lateral em subida à esquerda dando entrada independente às 12 kitnets.",
-    salao: "<strong>Salão Comercial (Térreo 1 — Rua Principal):</strong> 135 m² (faixa 120–150 m²) com vitrine para a rua comercial boa. Referência real de aluguel em Atibaia: <strong>R$ 6.000/mês</strong> (inquilino comercial típico arca com IPTU e manutenção corrente).",
-    andar1: "<strong>1º Andar Residencial (Térreo 2 — Rua Lateral à Esquerda):</strong> 6 kitnets (~28 m² cada) com acesso plano direto pela parte alta da rua lateral, sem escada. 6 × R$ 1.500 = <strong>R$ 9.000/mês brutos</strong>.",
-    andar2: "<strong>2º Andar Residencial (Escala que fecha a conta):</strong> mais 6 kitnets subindo apenas um lance de escada, com vista elevada sobre a rua principal. É este andar que dilui o terreno de R$ 400 mil e leva o bruto total para <strong>R$ 24.000/mês</strong>."
-  };
-
-  function selectLayer(layer) {
-    document.querySelectorAll(".layer-btn").forEach(b => b.classList.toggle("active", b.dataset.layer === layer));
-    const s = document.getElementById("svgLayerSalao");
-    const a1 = document.getElementById("svgLayer1");
-    const a2 = document.getElementById("svgLayer2");
-    [s, a1, a2].forEach(el => { el.classList.remove("active", "dimmed"); });
-    if (layer === "todos") {
-      [s, a1, a2].forEach(el => el.classList.add("active"));
-    } else {
-      s.classList.add(layer === "salao" ? "active" : "dimmed");
-      a1.classList.add(layer === "andar1" ? "active" : "dimmed");
-      a2.classList.add(layer === "andar2" ? "active" : "dimmed");
-    }
-    document.getElementById("maqueteExplain").innerHTML = layerTexts[layer];
-  }
-
-  // 2. SIMULADOR COMPLETO COM 6 PRESETS EXATOS DO ROTEIRO
   const presets = {
     principal: { own: false, terreno: 400000, registro: 0, qtdKit: 12, areaKit: 380, custoKitM2: 3000, areaSalao: 135, custoSalaoM2: 2200, muros: 120000, taxas: 80000, alugKit: 1500, ocupKit: 90, despKit: 20, alugSalao: 6000, ocupSalao: 92, despSalao: 10, cdb: 11.3, val: 0 },
     proprio:   { own: true,  terreno: 400000, registro: 0, qtdKit: 12, areaKit: 380, custoKitM2: 3000, areaSalao: 135, custoSalaoM2: 2200, muros: 120000, taxas: 80000, alugKit: 1500, ocupKit: 90, despKit: 20, alugSalao: 6000, ocupSalao: 92, despSalao: 10, cdb: 11.3, val: 0 },
@@ -1013,225 +843,206 @@
   };
 
   const els = {
-    own: document.getElementById("terrenoProprio"),
-    terreno: document.getElementById("inTerreno"),
+    own: document.getElementById("chkOwn"),
+    rgTerreno: document.getElementById("rgTerreno"), inTerreno: document.getElementById("inTerreno"),
+    rgQtdKit: document.getElementById("rgQtdKit"),   inQtdKit: document.getElementById("inQtdKit"),
+    rgAlugSalao: document.getElementById("rgAlugSalao"), inAlugSalao: document.getElementById("inAlugSalao"),
+    rgVal: document.getElementById("rgVal"),         inVal: document.getElementById("inVal"),
+    alugKit: document.getElementById("inAlugKit"),   cdb: document.getElementById("inCdb"),
+    areaKit: document.getElementById("inAreaKit"),   custoKitM2: document.getElementById("inCustoKitM2"),
+    areaSalao: document.getElementById("inAreaSalao"), custoSalaoM2: document.getElementById("inCustoSalaoM2"),
+    muros: document.getElementById("inMuros"),       taxas: document.getElementById("inTaxas"),
     registro: document.getElementById("inRegistro"),
-    qtdKit: document.getElementById("inQtdKit"),
-    areaKit: document.getElementById("inAreaKit"),
-    custoKitM2: document.getElementById("inCustoKitM2"),
-    areaSalao: document.getElementById("inAreaSalao"),
-    custoSalaoM2: document.getElementById("inCustoSalaoM2"),
-    muros: document.getElementById("inMuros"),
-    taxas: document.getElementById("inTaxas"),
-    cdb: document.getElementById("inCdb"),
-    alugKit: document.getElementById("inAlugKit"),
-    alugSalao: document.getElementById("inAlugSalao"),
-    ocupKit: document.getElementById("inOcupKit"),
-    despKit: document.getElementById("inDespKit"),
-    ocupSalao: document.getElementById("inOcupSalao"),
-    despSalao: document.getElementById("inDespSalao"),
-    valPct: document.getElementById("inValPct")
+    ocupKit: document.getElementById("inOcupKit"),   despKit: document.getElementById("inDespKit"),
+    ocupSalao: document.getElementById("inOcupSalao"), despSalao: document.getElementById("inDespSalao")
   };
 
   function brl(v) { return "R$ " + Math.round(v).toLocaleString("pt-BR"); }
   function pct(v, d = 1) { return v.toFixed(d).replace(".", ",") + "%"; }
-
-  let lastSummaryText = "";
+  let lastSummary = "";
 
   function recalc() {
     const own = els.own.checked;
-    els.terreno.disabled = own;
-    const terreno = own ? 0 : Math.max(0, parseFloat(els.terreno.value) || 0);
-    const registro = Math.max(0, parseFloat(els.registro.value) || 0);
-    const qtdKit = Math.max(1, parseInt(els.qtdKit.value, 10) || 12);
+    els.rgTerreno.disabled = own;
+    els.inTerreno.disabled = own;
+    const terreno = own ? 0 : Math.max(0, parseFloat(els.inTerreno.value) || 0);
+    const qtdKit = Math.max(1, parseInt(els.inQtdKit.value, 10) || 12);
+    const alugSalao = Math.max(0, parseFloat(els.inAlugSalao.value) || 0);
+    const valPct = Math.max(0, parseFloat(els.inVal.value) || 0);
+
+    const alugKit = Math.max(0, parseFloat(els.alugKit.value) || 0);
+    const cdb = Math.max(0, parseFloat(els.cdb.value) || 11.3);
     const areaKit = Math.max(0, parseFloat(els.areaKit.value) || 0);
     const custoKitM2 = Math.max(0, parseFloat(els.custoKitM2.value) || 0);
     const areaSalao = Math.max(0, parseFloat(els.areaSalao.value) || 0);
     const custoSalaoM2 = Math.max(0, parseFloat(els.custoSalaoM2.value) || 0);
     const muros = Math.max(0, parseFloat(els.muros.value) || 0);
     const taxas = Math.max(0, parseFloat(els.taxas.value) || 0);
-    const cdb = Math.max(0, parseFloat(els.cdb.value) || 11.3);
-
-    const alugKit = Math.max(0, parseFloat(els.alugKit.value) || 0);
-    const alugSalao = Math.max(0, parseFloat(els.alugSalao.value) || 0);
+    const registro = Math.max(0, parseFloat(els.registro.value) || 0);
     const ocupKit = Math.min(100, Math.max(0, parseFloat(els.ocupKit.value) || 0)) / 100;
     const despKit = Math.min(100, Math.max(0, parseFloat(els.despKit.value) || 0)) / 100;
     const ocupSalao = Math.min(100, Math.max(0, parseFloat(els.ocupSalao.value) || 0)) / 100;
     const despSalao = Math.min(100, Math.max(0, parseFloat(els.despSalao.value) || 0)) / 100;
-    const valPct = Math.max(0, parseFloat(els.valPct.value) || 0);
+
+    document.getElementById("outTerreno").textContent = own ? "Terreno próprio" : brl(terreno);
+    document.getElementById("outQtdKit").textContent = `${qtdKit} kitnets`;
+    document.getElementById("outAlugSalao").textContent = brl(alugSalao);
+    document.getElementById("outVal").textContent = `${pct(valPct)} a.a.`;
 
     const obraKit = areaKit * custoKitM2;
     const obraSalao = areaSalao * custoSalaoM2;
     const investTotal = terreno + registro + obraKit + obraSalao + muros + taxas;
 
-    const brutoKit = qtdKit * alugKit;
-    const brutoTotal = brutoKit + alugSalao;
-    const liqKit = brutoKit * ocupKit * (1 - despKit);
+    const brutoTotal = qtdKit * alugKit + alugSalao;
+    const liqKit = qtdKit * alugKit * ocupKit * (1 - despKit);
     const liqSalao = alugSalao * ocupSalao * (1 - despSalao);
     const liqMes = liqKit + liqSalao;
     const liqAno = liqMes * 12;
 
     const yieldAno = investTotal > 0 ? (liqAno / investTotal) * 100 : 0;
-    const yieldMes = yieldAno / 12;
     const payback = liqAno > 0 ? investTotal / liqAno : 0;
     const totalRendas = qtdKit + (alugSalao > 0 ? 1 : 0);
 
-    document.getElementById("outTotalRendas").textContent = `${totalRendas} RENDAS`;
-    document.getElementById("outInvest").textContent = brl(investTotal);
-    document.getElementById("outInvestSub").textContent =
-      `Obra kitnets: ${brl(obraKit / qtdKit)}/unid. · Salão: ${brl(obraSalao)}${own ? " · Terreno próprio" : ""}`;
+    document.getElementById("resTagInvest").textContent = `A) INVESTIMENTO & RENDA MENSAL (${totalRendas} RENDAS)`;
+    document.getElementById("resInvest").textContent = brl(investTotal);
+    document.getElementById("resRendaDetalhe").innerHTML =
+      `Renda bruta de <strong>${brl(brutoTotal)}/mês</strong> (${qtdKit} × ${brl(alugKit)} + salão ${brl(alugSalao)}) e líquido estimado pré-IR de <strong>${brl(liqMes)}/mês</strong> (${brl(liqAno)}/ano).`;
 
-    document.getElementById("outBruto").textContent = `${brl(brutoTotal)}/mês`;
-    document.getElementById("outBrutoSub").textContent =
-      `${qtdKit} × ${brl(alugKit)} + Salão ${brl(alugSalao)}`;
+    document.getElementById("resYield").textContent = `${pct(yieldAno)} ao ano · ${payback.toFixed(1).replace(".", ",")} anos`;
+    const yBox = document.getElementById("resYieldBox");
+    yBox.classList.remove("winner", "danger");
+    if (yieldAno >= cdb) {
+      yBox.classList.add("winner");
+      document.getElementById("resVeredito").innerHTML =
+        `<strong>Passa o CDB líquido em +${pct(yieldAno - cdb)} ao ano</strong> só na renda pré-IR (~${pct(yieldAno / 12, 2)}/mês) — e você ainda fica com o patrimônio de ${totalRendas} rendas reajustando.`;
+    } else if (yieldAno >= cdb - 1.0) {
+      yBox.classList.add("winner");
+      document.getElementById("resVeredito").innerHTML =
+        `Na renda sozinha pré-IR, fica ${pct(cdb - yieldAno)} abaixo do CDB líquido de 1 ano — mas você acumula o imóvel comercial + residencial de ${totalRendas} rendas. Com terreno próprio, a conta passa o CDB.`;
+    } else {
+      yBox.classList.add("danger");
+      document.getElementById("resVeredito").innerHTML =
+        `<strong>O CDB ganha na renda por ${pct(cdb - yieldAno)} ao ano.</strong> Sem escalar para 2 andares ou negociar melhor o terreno, essa conta não fecha só por renda.`;
+    }
 
-    document.getElementById("outLiqMes").textContent = `${brl(liqMes)}/mês`;
-    document.getElementById("outLiqAno").textContent =
-      `${brl(liqAno)}/ano (Kitnets ${brl(liqKit)} + Salão ${brl(liqSalao)})`;
-
-    document.getElementById("outYield").textContent = `${pct(yieldAno)} ao ano`;
-    document.getElementById("outPayback").textContent =
-      payback > 0 ? `Payback sem valorização: ${payback.toFixed(1).replace(".", ",")} anos` : "Payback: —";
-
-    // Barras comparativas vs CDB
     const maxRate = Math.max(yieldAno, cdb, 15);
-    document.getElementById("barImovelTxt").textContent = `${pct(yieldAno)} a.a. (${pct(yieldMes, 2)}/mês)`;
+    document.getElementById("barImovelTxt").textContent = `${pct(yieldAno)} a.a.`;
     document.getElementById("barCdbTxt").textContent = `${pct(cdb)} a.a.`;
     document.getElementById("barImovel").style.width = `${Math.min(100, Math.max(8, (yieldAno / maxRate) * 100))}%`;
     document.getElementById("barCdb").style.width = `${Math.min(100, Math.max(8, (cdb / maxRate) * 100))}%`;
 
-    const verdictEl = document.getElementById("outVerdict");
-    verdictEl.classList.remove("win", "lose");
-    if (yieldAno >= cdb) {
-      verdictEl.classList.add("win");
-      verdictEl.textContent = `Passa o CDB líquido em +${pct(yieldAno - cdb)} ao ano só na renda (pré-IR) — e você ainda fica com o prédio de ${totalRendas} rendas reajustando em contrato.`;
-    } else if (yieldAno >= cdb - 1.0) {
-      verdictEl.textContent = `Fica ${pct(cdb - yieldAno)} abaixo do CDB líquido na renda sozinha pré-IR. O diferencial aqui é acumular o patrimônio de ${totalRendas} rendas em rua comercial — e com terreno próprio a conta vira.`;
-    } else {
-      verdictEl.classList.add("lose");
-      verdictEl.textContent = `O CDB ganha na renda por ${pct(cdb - yieldAno)} ao ano. Sem escalar para 2 andares ou negociar melhor o terreno, essa conta não fecha só por renda.`;
-    }
-
-    // Camada separada de valorização (sempre fora do payback!)
-    document.getElementById("outValPct").textContent = `${pct(valPct)} a.a.`;
-    const valCard = document.getElementById("outValCard");
+    const valEl = document.getElementById("resValTexto");
     if (valPct === 0) {
-      valCard.innerHTML = `<strong>Camada 2 — Valorização (em 0,0% a.a.):</strong> considerando apenas a renda pura de <strong>${pct(yieldAno)} ao ano</strong>. O payback permanece em <strong>${payback.toFixed(1).replace(".", ",")} anos</strong>.`;
+      valEl.innerHTML = `Valorização em <strong>0,0% a.a.</strong> — conta 100% focada em renda pura (${pct(yieldAno)} ao ano). Payback sem valorização: <strong>${payback.toFixed(1).replace(".", ",")} anos</strong>.`;
     } else {
-      const ganhoValAno = investTotal * (valPct / 100);
-      const retEcoTotal = yieldAno + valPct;
-      valCard.innerHTML = `<strong>Camada 2 — Hipótese ilustrativa (${pct(valPct)} a.a.):</strong> +${brl(ganhoValAno)}/ano em valor patrimonial → retorno econômico total ilustrativo de <strong>${pct(retEcoTotal)} ao ano</strong> (antes de IR, custos de venda e sem liquidez). <em>Payback continua ${payback.toFixed(1).replace(".", ",")} anos (valorização nunca entra no payback).</em>`;
+      const ganhoVal = investTotal * (valPct / 100);
+      valEl.innerHTML = `Hipótese ilustrativa de <strong>${pct(valPct)} a.a.</strong> (+${brl(ganhoVal)}/ano em valor patrimonial) → retorno econômico total ilustrativo de <strong>${pct(yieldAno + valPct)} ao ano</strong> (antes de IR, custos de venda e sem liquidez). <em>Payback continua ${payback.toFixed(1).replace(".", ",")} anos.</em>`;
     }
 
-    // Atualiza WhatsApp dinâmico + resumo copiável
-    lastSummaryText = `Testei a conta de ${totalRendas} aluguéis em Atibaia (${qtdKit} kitnets + salão ${areaSalao} m²${own ? ", terreno próprio" : ", terreno " + brl(terreno)}): investimento ${brl(investTotal)}, bruto ${brl(brutoTotal)}/mês, líquido pré-IR ${brl(liqMes)}/mês (${pct(yieldAno)} a.a., payback ${payback.toFixed(1).replace(".", ",")} anos vs CDB ${pct(cdb)} a.a.).`;
+    lastSummary = `Simulei os ${totalRendas} aluguéis em Atibaia (${qtdKit} kitnets + salão ${brl(alugSalao)}/mês${own ? ", terreno próprio" : ", terreno " + brl(terreno)}): investimento ${brl(investTotal)}, bruto ${brl(brutoTotal)}/mês, líquido pré-IR ${brl(liqMes)}/mês (${pct(yieldAno)} a.a., payback ${payback.toFixed(1).replace(".", ",")} anos vs CDB ${pct(cdb)} a.a.).`;
     document.getElementById("btnSimWa").href =
-      `https://wa.me/5511981749220?text=${encodeURIComponent("Olá Luis Claudio! " + lastSummaryText + " Quero analisar um terreno ou projeto em Atibaia.")}`;
+      `https://wa.me/5511981749220?text=${encodeURIComponent("Olá Luis Claudio! " + lastSummary + " Quero avaliar um terreno em Atibaia.")}`;
   }
 
   function applyPreset(key) {
     const p = presets[key];
     if (!p) return;
-    document.querySelectorAll(".preset-btn").forEach(b => b.classList.toggle("active", b.dataset.preset === key));
+    document.querySelectorAll(".preset-chip").forEach(b => b.classList.toggle("active", b.dataset.preset === key));
     els.own.checked = p.own;
-    els.terreno.value = p.terreno;
+    els.rgTerreno.value = p.terreno; els.inTerreno.value = p.terreno;
+    els.rgQtdKit.value = p.qtdKit;   els.inQtdKit.value = p.qtdKit;
+    els.rgAlugSalao.value = p.alugSalao; els.inAlugSalao.value = p.alugSalao;
+    els.rgVal.value = p.val;         els.inVal.value = p.val;
+    els.alugKit.value = p.alugKit;   els.cdb.value = p.cdb;
+    els.areaKit.value = p.areaKit;   els.custoKitM2.value = p.custoKitM2;
+    els.areaSalao.value = p.areaSalao; els.custoSalaoM2.value = p.custoSalaoM2;
+    els.muros.value = p.muros;       els.taxas.value = p.taxas;
     els.registro.value = p.registro;
-    els.qtdKit.value = p.qtdKit;
-    els.areaKit.value = p.areaKit;
-    els.custoKitM2.value = p.custoKitM2;
-    els.areaSalao.value = p.areaSalao;
-    els.custoSalaoM2.value = p.custoSalaoM2;
-    els.muros.value = p.muros;
-    els.taxas.value = p.taxas;
-    els.alugKit.value = p.alugKit;
-    els.ocupKit.value = p.ocupKit;
-    els.despKit.value = p.despKit;
-    els.alugSalao.value = p.alugSalao;
-    els.ocupSalao.value = p.ocupSalao;
-    els.despSalao.value = p.despSalao;
-    els.cdb.value = p.cdb;
-    els.valPct.value = p.val;
+    els.ocupKit.value = p.ocupKit;   els.despKit.value = p.despKit;
+    els.ocupSalao.value = p.ocupSalao; els.despSalao.value = p.despSalao;
     recalc();
   }
 
-  document.querySelectorAll(".preset-btn").forEach(b => b.addEventListener("click", () => applyPreset(b.dataset.preset)));
-  Object.values(els).forEach(el => {
+  function bindPair(rg, num, onQtd) {
+    const sync = (src, dst) => {
+      dst.value = src.value;
+      document.querySelectorAll(".preset-chip").forEach(b => b.classList.remove("active"));
+      if (onQtd) {
+        const q = Math.max(1, parseInt(src.value, 10) || 12);
+        els.areaKit.value = Math.round(q * 31.67 / 10) * 10;
+      }
+      recalc();
+    };
+    rg.addEventListener("input", () => sync(rg, num));
+    num.addEventListener("input", () => sync(num, rg));
+  }
+  bindPair(els.rgTerreno, els.inTerreno, false);
+  bindPair(els.rgQtdKit, els.inQtdKit, true);
+  bindPair(els.rgAlugSalao, els.inAlugSalao, false);
+  bindPair(els.rgVal, els.inVal, false);
+
+  els.own.addEventListener("change", () => {
+    document.querySelectorAll(".preset-chip").forEach(b => b.classList.remove("active"));
+    recalc();
+  });
+  [els.alugKit, els.cdb, els.areaKit, els.custoKitM2, els.areaSalao, els.custoSalaoM2, els.muros, els.taxas, els.registro, els.ocupKit, els.despKit, els.ocupSalao, els.despSalao].forEach(el => {
     el.addEventListener("input", () => {
-      document.querySelectorAll(".preset-btn").forEach(b => b.classList.remove("active"));
+      document.querySelectorAll(".preset-chip").forEach(b => b.classList.remove("active"));
       recalc();
     });
-    el.addEventListener("change", recalc);
   });
+  document.querySelectorAll(".preset-chip").forEach(b => b.addEventListener("click", () => applyPreset(b.dataset.preset)));
   recalc();
 
-  // 3. SEÇÃO DEBATE INTERATIVO ("ESQUECI DE ALGO?")
+  // DEBATE INTERATIVO
   const objections = {
     cdb: {
-      title: "Resposta direta: CDB vs. 13 Aluguéis",
-      text: "Com o terreno considerado a R$ 400 mil, na renda sozinha você está quase certo hoje: 10,6% antes do IR contra CDB líquido de 11,3% ao ano — e a conta aqui admite isso sem esconder. O jogo vira quando o terreno já é seu (13,1% ao ano) ou quando você considera que no CDB seu capital continua só dinheiro se a taxa cair, enquanto aqui ficam 13 aluguéis reajustando e um prédio comercial em esquina.",
+      title: "CDB vs. 13 Aluguéis: onde cada um ganha",
+      text: "Com o terreno considerado a R$ 400 mil, na renda sozinha você está perto de certo hoje: 10,6% antes do IR contra CDB líquido de 11,3% ao ano, e foi exatamente isso que a conta mostrou sem maquiagem. O jogo vira com o terreno que já é seu (13,1% ao ano) — e com o fato de que no imóvel ficam 13 rendas reajustando em contrato mais o patrimônio em rua comercial.",
       comment: "Testei a conta de 13 aluguéis: com terreno a R$ 400k o CDB ainda empata na renda, mas com terreno próprio os 13,1% a.a. + patrimônio viram o jogo!"
     },
     muro: {
-      title: "Resposta direta: R$ 120 mil de muro em declive é pouco?",
-      text: "Pode ser sim — depende totalmente do desnível e do tipo de solo. Os R$ 120 mil são piso de planejamento, não orçamento fechado. Em declive mais acentuado, contenção e drenagem pesada exigem sondagem e projeto antes de fechar qualquer conta. Inclusive você pode subir esse campo lá em cima no simulador para R$ 200 mil ou R$ 250 mil agora e ver o impacto exato!",
-      comment: "Na conta dos 13 aluguéis, para o declive que conheço eu colocaria mais verba de arrimo e contenção — alguém já orçou muro parecido em Atibaia?"
+      title: "R$ 120 mil de muro em declive é pouco?",
+      text: "Pode ser sim — depende do desnível e do solo. Os R$ 120 mil são piso de planejamento, não orçamento fechado. Abra 'Ajustar premissas avançadas' no simulador acima e suba esse campo para R$ 200 mil ou R$ 250 mil para ver o impacto exato no seu caso. Arrimo pesado exige sondagem e projeto antes de fechar a conta.",
+      comment: "Na conta dos 13 aluguéis, para o declive que conheço eu colocaria mais verba de arrimo e contenção — quanto vocês têm gastado nisso em Atibaia?"
     },
     salao: {
-      title: "Resposta direta: Salão de 135 m² aluga por R$ 6.000 em Atibaia?",
-      text: "Em rua comercial boa de Atibaia, sim — é referência real de mercado (faixa de 120 a 150 m² a R$ 6.000/mês, existindo caso real ainda maior, ~220 m² em terreno em L). Mas rua manda mais que metragem: se o seu ponto for secundário, troque o aluguel do salão no simulador para R$ 4.000 ou R$ 4.500 e veja se a conta ainda fecha.",
-      comment: "Aqui no bairro que eu olho em Atibaia o ponto comercial muda tudo na conta — qual rua vocês acham que sustenta salão de R$ 6 mil?"
+      title: "Salão de 135 m² aluga por R$ 6.000 em Atibaia?",
+      text: "Em rua comercial boa de Atibaia, sim — é referência real de mercado (faixa de 120 a 150 m² a R$ 6.000/mês, existindo caso real de cerca de 220 m² em terreno em L). Mas rua manda mais que metragem: deslize o controle do salão no simulador para o aluguel real da sua rua e veja se fecha.",
+      comment: "O ponto comercial muda tudo na conta dos 13 aluguéis — qual rua em Atibaia vocês acham que sustenta salão de R$ 6 mil?"
     },
     vaga: {
-      title: "Resposta direta: Prefeitura aprova 12 ou 16 kitnets?",
-      text: "Vaga e os dois recuos da esquina são exatamente o que mais corta unidade! Por isso 16 kitnets fica apenas como teto teórico e nunca como promessa. Antes de comprar qualquer lote, é obrigatório puxar consulta de viabilidade e uso do solo na Prefeitura para confirmar se o endereço aceita uso misto e quantas unidades cabem de fato.",
-      comment: "O ponto crítico dessa conta é vaga + dois recuos da esquina na Prefeitura! Alguém já aprovou uso misto com 12 unidades em 360 m² em Atibaia?"
+      title: "Prefeitura aprova 12 ou 16 kitnets?",
+      text: "Vaga e os dois recuos da esquina são justamente o que mais corta unidade. Por isso 16 kitnets fica como teto teórico, nunca como promessa. Antes de comprar qualquer lote, é obrigatório consultar viabilidade e uso do solo na Prefeitura para confirmar se o endereço aceita uso misto e quantas unidades cabem.",
+      comment: "O ponto crítico dessa conta é vaga + dois recuos da esquina na Prefeitura! Alguém já aprovou uso misto com 12 unidades em 360 m²?"
     },
     ir: {
-      title: "Resposta direta: Cadê o IR, ITBI e mobília?",
-      text: "Ótima cobrança! A conta de renda aqui é declaradamente ANTES do Imposto de Renda — porque o imposto muda muito conforme você recebe na pessoa física ou numa holding/PJ. Já o ITBI e registro têm campo próprio editável no simulador lá em cima (basta colocar ex. R$ 20.000 para incluir na conta na hora!). E mobília só entra se você optar por alugar mobiliada (onde o aluguel também sobe).",
-      comment: "Lembrei de incluir ITBI, registro e o impacto do IR (PF vs PJ) na conta dos 13 aluguéis — faz diferença no payback!"
+      title: "Onde entram Imposto de Renda, ITBI e mobília?",
+      text: "A conta de renda aqui é declaradamente antes do Imposto de Renda, porque a alíquota muda muito entre Pessoa Física e PJ/holding. Já ITBI e registro têm campo editável em 'Ajustar premissas avançadas' no simulador acima. E mobília só entra se você optar por alugar mobiliada (onde o aluguel também sobe).",
+      comment: "Lembrei de testar ITBI, registro e o impacto do IR (PF vs PJ) na conta dos 13 aluguéis — muda bastante o payback!"
     },
     val: {
-      title: "Resposta direta: Valorização está inflando a conta?",
-      text: "Não! Por transparência total, o simulador abre com valorização em 0,0% e ela NUNCA entra no cálculo do payback. Os 10,6% a.a. (ou 13,1% com terreno próprio) são puramente renda de aluguel. Você só mexe no slider de valorização se quiser testar a sua própria hipótese de patrimônio no longo prazo.",
+      title: "Valorização está inflando a conta?",
+      text: "Não. Por transparência, o simulador abre em 0,0% e a valorização nunca entra no payback. Os 10,6% ao ano (ou 13,1% com terreno próprio) são puramente renda de aluguel. Você só move o controle de valorização se quiser testar a sua própria hipótese de patrimônio.",
       comment: "Gostei de a valorização abrir em 0% e ficar fora do payback — conta honesta sem prometer ganho garantido!"
     }
   };
+  let curObj = "cdb";
+  function selectObj(k) {
+    curObj = k;
+    document.querySelectorAll(".obj-chip").forEach(b => b.classList.toggle("active", b.dataset.obj === k));
+    document.getElementById("objTitle").textContent = objections[k].title;
+    document.getElementById("objText").textContent = objections[k].text;
+  }
+  function copyToClip(txt, tid) {
+    const show = () => { const el = document.getElementById(tid); if (el) { el.classList.add("show"); setTimeout(() => el.classList.remove("show"), 2000); } };
+    if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(txt).then(show).catch(show);
+    else show();
+  }
+  function copyDebate() { copyToClip(objections[curObj].comment, "toastDebate"); }
+  function copySummary() { copyToClip(lastSummary + " Simulador: https://luislcsr-oss.github.io/terrenodeclive/kitnet/", "toastSum"); }
 
-  let currentObjKey = "cdb";
-  function selectObj(key) {
-    currentObjKey = key;
-    document.querySelectorAll(".obj-btn").forEach(b => b.classList.toggle("active", b.dataset.obj === key));
-    document.getElementById("objAnswerTitle").textContent = objections[key].title;
-    document.getElementById("objAnswerText").textContent = objections[key].text;
-  }
-
-  function flashToast(id) {
-    const t = document.getElementById(id);
-    if (!t) return;
-    t.classList.add("show");
-    setTimeout(() => t.classList.remove("show"), 2200);
-  }
-
-  function copyText(txt, toastId) {
-    if (navigator.clipboard && navigator.clipboard.writeText) {
-      navigator.clipboard.writeText(txt).then(() => flashToast(toastId)).catch(() => flashToast(toastId));
-    } else {
-      flashToast(toastId);
-    }
-  }
-
-  function copyMySummary() {
-    copyText(lastSummaryText + " Simulei em: https://luislcsr-oss.github.io/terrenodeclive/kitnet/", "toastCopy1");
-  }
-  function copyDebateComment() {
-    copyText(objections[currentObjKey].comment, "toastDebate");
-  }
-  function copyPageLink() {
-    copyText("https://luislcsr-oss.github.io/terrenodeclive/kitnet/", "toastLink");
-  }
-
-  // 4. CHECKLIST INTERATIVO COM LOCALSTORAGE
+  // CHECKLIST INTERATIVO
   const boxes = Array.from(document.querySelectorAll(".chk-box"));
   const chkCount = document.getElementById("chkCount");
   const chkFill = document.getElementById("chkFill");
